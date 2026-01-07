@@ -1,0 +1,334 @@
+{
+  "info": {
+    "name": "LidCoin - Smart Contract Service",
+    "description": "Collection complète des API du service Smart Contract",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:7070",
+      "type": "string"
+    }
+  ],
+  "item": [
+    {
+      "name": "Health Checks",
+      "item": [
+        {
+          "name": "Health Check",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/health",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "health"]
+            }
+          }
+        },
+        {
+          "name": "Readiness Check",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/health/ready",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "health", "ready"]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Contract Management",
+      "item": [
+        {
+          "name": "Create Token Contract",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"contractName\": \"LidCoin Token\",\n  \"contractType\": \"TOKEN\",\n  \"creatorId\": 1,\n  \"ownerId\": 1,\n  \"description\": \"Contrat de token LidCoin\",\n  \"version\": \"1.0.0\",\n  \"sourceCode\": \"pragma solidity ^0.8.0; contract LidCoinToken { ... }\",\n  \"gasLimit\": 300000,\n  \"gasPrice\": 20\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/contracts",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "contracts"]
+            }
+          }
+        },
+        {
+          "name": "Create Payment Contract",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"contractName\": \"Payment Gateway\",\n  \"contractType\": \"PAYMENT\",\n  \"creatorId\": 1,\n  \"ownerId\": 1,\n  \"description\": \"Contrat de paiement automatique\",\n  \"version\": \"1.0.0\",\n  \"gasLimit\": 200000,\n  \"gasPrice\": 15\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/contracts",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "contracts"]
+            }
+          }
+        },
+        {
+          "name": "Create Escrow Contract",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"contractName\": \"Escrow Service\",\n  \"contractType\": \"ESCROW\",\n  \"creatorId\": 2,\n  \"ownerId\": 2,\n  \"description\": \"Contrat d'entiercement pour transactions sécurisées\",\n  \"version\": \"1.0.0\",\n  \"gasLimit\": 250000,\n  \"gasPrice\": 18\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/contracts",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "contracts"]
+            }
+          }
+        },
+        {
+          "name": "Deploy Contract",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"contractId\": 1,\n  \"deployerId\": 1,\n  \"gasLimit\": 300000,\n  \"gasPrice\": 20,\n  \"constructorParams\": {\n    \"name\": \"LidCoin\",\n    \"symbol\": \"LID\",\n    \"totalSupply\": \"1000000\"\n  }\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/contracts/deploy",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "contracts", "deploy"]
+            }
+          }
+        },
+        {
+          "name": "Get Contract by ID",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/contracts/1",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "contracts", "1"]
+            }
+          }
+        },
+        {
+          "name": "Get Contract by Address",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/contracts/address/0x1234567890abcdef",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "contracts", "address", "0x1234567890abcdef"]
+            }
+          }
+        },
+        {
+          "name": "Get User Contracts",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/contracts/user/1",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "contracts", "user", "1"]
+            }
+          }
+        },
+        {
+          "name": "Get Contracts by Type",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/contracts/type/TOKEN",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "contracts", "type", "TOKEN"]
+            }
+          }
+        },
+        {
+          "name": "Get Contracts by Status",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/contracts/status/DEPLOYED",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "contracts", "status", "DEPLOYED"]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Contract Execution",
+      "item": [
+        {
+          "name": "Execute Transfer Function",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"contractAddress\": \"0x1234567890abcdef\",\n  \"functionName\": \"transfer\",\n  \"executorId\": 1,\n  \"parameters\": [\n    \"0xrecipientaddress\",\n    \"1000\"\n  ],\n  \"value\": 0,\n  \"gasLimit\": 50000\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/contracts/execute",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "contracts", "execute"]
+            }
+          }
+        },
+        {
+          "name": "Execute Approve Function",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"contractAddress\": \"0x1234567890abcdef\",\n  \"functionName\": \"approve\",\n  \"executorId\": 1,\n  \"parameters\": [\n    \"0xspenderaddress\",\n    \"5000\"\n  ],\n  \"gasLimit\": 50000\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/contracts/execute",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "contracts", "execute"]
+            }
+          }
+        },
+        {
+          "name": "Execute Mint Function",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"contractAddress\": \"0x1234567890abcdef\",\n  \"functionName\": \"mint\",\n  \"executorId\": 1,\n  \"parameters\": [\n    \"0xrecipientaddress\",\n    \"10000\"\n  ],\n  \"gasLimit\": 80000\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/contracts/execute",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "contracts", "execute"]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Contract Verification",
+      "item": [
+        {
+          "name": "Verify Contract",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"contractAddress\": \"0x1234567890abcdef\",\n  \"sourceCode\": \"pragma solidity ^0.8.0; contract LidCoinToken { ... }\",\n  \"compilerVersion\": \"v0.8.20\",\n  \"optimizationEnabled\": true\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/contracts/verify",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "contracts", "verify"]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Contract Control",
+      "item": [
+        {
+          "name": "Pause Contract",
+          "request": {
+            "method": "PUT",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/contracts/0x1234567890abcdef/pause",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "contracts", "0x1234567890abcdef", "pause"]
+            }
+          }
+        },
+        {
+          "name": "Resume Contract",
+          "request": {
+            "method": "PUT",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/contracts/0x1234567890abcdef/resume",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "contracts", "0x1234567890abcdef", "resume"]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Statistics",
+      "item": [
+        {
+          "name": "Get Contract Stats",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/contracts/stats",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "contracts", "stats"]
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

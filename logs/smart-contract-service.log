@@ -1,0 +1,822 @@
+2026-01-07T23:30:15.490+01:00  INFO 14160 --- [smart-contract-service] [restartedMain] c.l.s.contrat.SmartContratApplication    : Starting SmartContratApplication using Java 24.0.2 with PID 14160 (C:\Projet java\LidCoin Project\smart contrat\smart-contrat\target\classes started by HIDAYA in C:\Projet java\LidCoin Project\smart contrat)
+2026-01-07T23:30:15.497+01:00 DEBUG 14160 --- [smart-contract-service] [restartedMain] c.l.s.contrat.SmartContratApplication    : Running with Spring Boot v4.0.1, Spring v7.0.2
+2026-01-07T23:30:15.498+01:00  INFO 14160 --- [smart-contract-service] [restartedMain] c.l.s.contrat.SmartContratApplication    : No active profile set, falling back to 1 default profile: "default"
+2026-01-07T23:30:15.638+01:00  INFO 14160 --- [smart-contract-service] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-01-07T23:30:15.639+01:00  INFO 14160 --- [smart-contract-service] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-01-07T23:30:20.358+01:00  WARN 14160 --- [smart-contract-service] [restartedMain] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.support.BeanDefinitionOverrideException: Invalid bean definition with name 'blockchain-service.FeignClientSpecification' defined in null: Cannot register bean definition [Generic bean: class=org.springframework.cloud.openfeign.FeignClientSpecification; scope=; abstract=false; lazyInit=null; autowireMode=0; dependencyCheck=0; autowireCandidate=true; primary=false; fallback=false; factoryBeanName=null; factoryMethodName=null; initMethodNames=null; destroyMethodNames=null] for bean 'blockchain-service.FeignClientSpecification' since there is already [Generic bean: class=org.springframework.cloud.openfeign.FeignClientSpecification; scope=; abstract=false; lazyInit=null; autowireMode=0; dependencyCheck=0; autowireCandidate=true; primary=false; fallback=false; factoryBeanName=null; factoryMethodName=null; initMethodNames=null; destroyMethodNames=null] bound.
+2026-01-07T23:30:20.375+01:00  INFO 14160 --- [smart-contract-service] [restartedMain] .s.b.a.l.ConditionEvaluationReportLogger : 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2026-01-07T23:30:20.426+01:00 ERROR 14160 --- [smart-contract-service] [restartedMain] o.s.b.d.LoggingFailureAnalysisReporter   : 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+The bean 'blockchain-service.FeignClientSpecification' could not be registered. A bean with that name has already been defined and overriding is disabled.
+
+Action:
+
+Consider renaming one of the beans or enabling overriding by setting spring.main.allow-bean-definition-overriding=true
+
+2026-01-07T23:30:51.526+01:00  INFO 5092 --- [smart-contract-service] [restartedMain] c.l.s.contrat.SmartContratApplication    : Starting SmartContratApplication using Java 24.0.2 with PID 5092 (C:\Projet java\LidCoin Project\smart contrat\smart-contrat\target\classes started by HIDAYA in C:\Projet java\LidCoin Project\smart contrat)
+2026-01-07T23:30:51.531+01:00 DEBUG 5092 --- [smart-contract-service] [restartedMain] c.l.s.contrat.SmartContratApplication    : Running with Spring Boot v4.0.1, Spring v7.0.2
+2026-01-07T23:30:51.532+01:00  INFO 5092 --- [smart-contract-service] [restartedMain] c.l.s.contrat.SmartContratApplication    : No active profile set, falling back to 1 default profile: "default"
+2026-01-07T23:30:51.714+01:00  INFO 5092 --- [smart-contract-service] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-01-07T23:30:51.715+01:00  INFO 5092 --- [smart-contract-service] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-01-07T23:30:53.095+01:00  INFO 5092 --- [smart-contract-service] [restartedMain] o.s.b.f.s.DefaultListableBeanFactory     : Overriding bean definition for bean 'blockchain-service.FeignClientSpecification' with an equivalent definition: replacing [Generic bean: class=org.springframework.cloud.openfeign.FeignClientSpecification; scope=; abstract=false; lazyInit=null; autowireMode=0; dependencyCheck=0; autowireCandidate=true; primary=false; fallback=false; factoryBeanName=null; factoryMethodName=null; initMethodNames=null; destroyMethodNames=null] with [Generic bean: class=org.springframework.cloud.openfeign.FeignClientSpecification; scope=; abstract=false; lazyInit=null; autowireMode=0; dependencyCheck=0; autowireCandidate=true; primary=false; fallback=false; factoryBeanName=null; factoryMethodName=null; initMethodNames=null; destroyMethodNames=null]
+2026-01-07T23:30:53.097+01:00  INFO 5092 --- [smart-contract-service] [restartedMain] o.s.b.f.s.DefaultListableBeanFactory     : Overriding bean definition for bean 'com.lidcoin.smart.contrat.infrastructure.feign.BlockchainServiceClient' with an equivalent definition: replacing [Generic bean: class=org.springframework.cloud.openfeign.FeignClientFactoryBean; scope=; abstract=false; lazyInit=null; autowireMode=2; dependencyCheck=0; autowireCandidate=true; primary=true; fallback=false; factoryBeanName=null; factoryMethodName=null; initMethodNames=null; destroyMethodNames=null] with [Generic bean: class=org.springframework.cloud.openfeign.FeignClientFactoryBean; scope=; abstract=false; lazyInit=null; autowireMode=2; dependencyCheck=0; autowireCandidate=true; primary=true; fallback=false; factoryBeanName=null; factoryMethodName=null; initMethodNames=null; destroyMethodNames=null]
+2026-01-07T23:30:53.097+01:00  INFO 5092 --- [smart-contract-service] [restartedMain] o.s.b.f.s.DefaultListableBeanFactory     : Overriding bean definition for bean 'user-service.FeignClientSpecification' with an equivalent definition: replacing [Generic bean: class=org.springframework.cloud.openfeign.FeignClientSpecification; scope=; abstract=false; lazyInit=null; autowireMode=0; dependencyCheck=0; autowireCandidate=true; primary=false; fallback=false; factoryBeanName=null; factoryMethodName=null; initMethodNames=null; destroyMethodNames=null] with [Generic bean: class=org.springframework.cloud.openfeign.FeignClientSpecification; scope=; abstract=false; lazyInit=null; autowireMode=0; dependencyCheck=0; autowireCandidate=true; primary=false; fallback=false; factoryBeanName=null; factoryMethodName=null; initMethodNames=null; destroyMethodNames=null]
+2026-01-07T23:30:53.098+01:00  INFO 5092 --- [smart-contract-service] [restartedMain] o.s.b.f.s.DefaultListableBeanFactory     : Overriding bean definition for bean 'com.lidcoin.smart.contrat.infrastructure.feign.UserServiceClient' with an equivalent definition: replacing [Generic bean: class=org.springframework.cloud.openfeign.FeignClientFactoryBean; scope=; abstract=false; lazyInit=null; autowireMode=2; dependencyCheck=0; autowireCandidate=true; primary=true; fallback=false; factoryBeanName=null; factoryMethodName=null; initMethodNames=null; destroyMethodNames=null] with [Generic bean: class=org.springframework.cloud.openfeign.FeignClientFactoryBean; scope=; abstract=false; lazyInit=null; autowireMode=2; dependencyCheck=0; autowireCandidate=true; primary=true; fallback=false; factoryBeanName=null; factoryMethodName=null; initMethodNames=null; destroyMethodNames=null]
+2026-01-07T23:30:53.099+01:00  INFO 5092 --- [smart-contract-service] [restartedMain] o.s.b.f.s.DefaultListableBeanFactory     : Overriding bean definition for bean 'wallet-service.FeignClientSpecification' with an equivalent definition: replacing [Generic bean: class=org.springframework.cloud.openfeign.FeignClientSpecification; scope=; abstract=false; lazyInit=null; autowireMode=0; dependencyCheck=0; autowireCandidate=true; primary=false; fallback=false; factoryBeanName=null; factoryMethodName=null; initMethodNames=null; destroyMethodNames=null] with [Generic bean: class=org.springframework.cloud.openfeign.FeignClientSpecification; scope=; abstract=false; lazyInit=null; autowireMode=0; dependencyCheck=0; autowireCandidate=true; primary=false; fallback=false; factoryBeanName=null; factoryMethodName=null; initMethodNames=null; destroyMethodNames=null]
+2026-01-07T23:30:53.100+01:00  INFO 5092 --- [smart-contract-service] [restartedMain] o.s.b.f.s.DefaultListableBeanFactory     : Overriding bean definition for bean 'com.lidcoin.smart.contrat.infrastructure.feign.WalletServiceClient' with an equivalent definition: replacing [Generic bean: class=org.springframework.cloud.openfeign.FeignClientFactoryBean; scope=; abstract=false; lazyInit=null; autowireMode=2; dependencyCheck=0; autowireCandidate=true; primary=true; fallback=false; factoryBeanName=null; factoryMethodName=null; initMethodNames=null; destroyMethodNames=null] with [Generic bean: class=org.springframework.cloud.openfeign.FeignClientFactoryBean; scope=; abstract=false; lazyInit=null; autowireMode=2; dependencyCheck=0; autowireCandidate=true; primary=true; fallback=false; factoryBeanName=null; factoryMethodName=null; initMethodNames=null; destroyMethodNames=null]
+2026-01-07T23:30:53.638+01:00  INFO 5092 --- [smart-contract-service] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-01-07T23:30:53.798+01:00  INFO 5092 --- [smart-contract-service] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 140 ms. Found 1 JPA repository interface.
+2026-01-07T23:30:54.322+01:00  INFO 5092 --- [smart-contract-service] [restartedMain] o.s.cloud.context.scope.GenericScope     : BeanFactory id=99508cd2-228b-3481-97a0-e66cce11e2bb
+2026-01-07T23:30:55.725+01:00  INFO 5092 --- [smart-contract-service] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 7070 (http)
+2026-01-07T23:30:55.806+01:00  INFO 5092 --- [smart-contract-service] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-01-07T23:30:55.811+01:00  INFO 5092 --- [smart-contract-service] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.15]
+2026-01-07T23:30:55.992+01:00  INFO 5092 --- [smart-contract-service] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 4276 ms
+2026-01-07T23:30:56.778+01:00  INFO 5092 --- [smart-contract-service] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-01-07T23:30:57.040+01:00  INFO 5092 --- [smart-contract-service] [restartedMain] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.0.Final
+2026-01-07T23:30:58.616+01:00  INFO 5092 --- [smart-contract-service] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-01-07T23:30:58.712+01:00  INFO 5092 --- [smart-contract-service] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-01-07T23:30:59.251+01:00  INFO 5092 --- [smart-contract-service] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:smartcontractdb user=SA
+2026-01-07T23:30:59.254+01:00  INFO 5092 --- [smart-contract-service] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-01-07T23:30:59.324+01:00  WARN 5092 --- [smart-contract-service] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-01-07T23:30:59.384+01:00  INFO 5092 --- [smart-contract-service] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:mem:smartcontractdb]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.4.240
+	Default catalog/schema: SMARTCONTRACTDB/PUBLIC
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 100
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-01-07T23:30:59.889+01:00 ERROR 5092 --- [smart-contract-service] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Failed to initialize JPA EntityManagerFactory: Property 'com.lidcoin.smart.contrat.domain.model.SmartContract.parameters' is annotated '@MapKeyColumn' but is not of type 'java.util.Map'
+2026-01-07T23:30:59.891+01:00  WARN 5092 --- [smart-contract-service] [restartedMain] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'entityManagerFactory' defined in class path resource [org/springframework/boot/hibernate/autoconfigure/HibernateJpaConfiguration.class]: Property 'com.lidcoin.smart.contrat.domain.model.SmartContract.parameters' is annotated '@MapKeyColumn' but is not of type 'java.util.Map'
+2026-01-07T23:30:59.900+01:00  WARN 5092 --- [smart-contract-service] [restartedMain] o.s.b.f.support.DisposableBeanAdapter    : Invocation of destroy method failed on bean with name 'inMemoryDatabaseShutdownExecutor': org.h2.jdbc.JdbcSQLNonTransientConnectionException: La base de données est déjà fermée (pour désactiver la fermeture automatique à l'arrêt de la VM, ajoutez "; DB_CLOSE_ON_EXIT = FALSE" à l'URL db)
+Database is already closed (to disable automatic closing at VM shutdown, add ";DB_CLOSE_ON_EXIT=FALSE" to the db URL) [90121-240]
+2026-01-07T23:30:59.900+01:00  INFO 5092 --- [smart-contract-service] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-01-07T23:30:59.907+01:00  INFO 5092 --- [smart-contract-service] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-01-07T23:30:59.912+01:00  INFO 5092 --- [smart-contract-service] [restartedMain] o.apache.catalina.core.StandardService   : Stopping service [Tomcat]
+2026-01-07T23:30:59.934+01:00  INFO 5092 --- [smart-contract-service] [restartedMain] .s.b.a.l.ConditionEvaluationReportLogger : 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2026-01-07T23:30:59.968+01:00 ERROR 5092 --- [smart-contract-service] [restartedMain] o.s.boot.SpringApplication               : Application run failed
+
+org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'entityManagerFactory' defined in class path resource [org/springframework/boot/hibernate/autoconfigure/HibernateJpaConfiguration.class]: Property 'com.lidcoin.smart.contrat.domain.model.SmartContract.parameters' is annotated '@MapKeyColumn' but is not of type 'java.util.Map'
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1817) ~[spring-beans-7.0.2.jar:7.0.2]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:603) ~[spring-beans-7.0.2.jar:7.0.2]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:525) ~[spring-beans-7.0.2.jar:7.0.2]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:333) ~[spring-beans-7.0.2.jar:7.0.2]
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:371) ~[spring-beans-7.0.2.jar:7.0.2]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:331) ~[spring-beans-7.0.2.jar:7.0.2]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:201) ~[spring-beans-7.0.2.jar:7.0.2]
+	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:976) ~[spring-context-7.0.2.jar:7.0.2]
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:620) ~[spring-context-7.0.2.jar:7.0.2]
+	at org.springframework.boot.web.server.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:143) ~[spring-boot-web-server-4.0.1.jar:4.0.1]
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:756) ~[spring-boot-4.0.1.jar:4.0.1]
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:445) ~[spring-boot-4.0.1.jar:4.0.1]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:321) ~[spring-boot-4.0.1.jar:4.0.1]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1365) ~[spring-boot-4.0.1.jar:4.0.1]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1354) ~[spring-boot-4.0.1.jar:4.0.1]
+	at com.lidcoin.smart.contrat.SmartContratApplication.main(SmartContratApplication.java:12) ~[classes/:na]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565) ~[na:na]
+	at org.springframework.boot.devtools.restart.RestartLauncher.run(RestartLauncher.java:52) ~[spring-boot-devtools-4.0.1.jar:4.0.1]
+Caused by: org.hibernate.AnnotationException: Property 'com.lidcoin.smart.contrat.domain.model.SmartContract.parameters' is annotated '@MapKeyColumn' but is not of type 'java.util.Map'
+	at org.hibernate.boot.model.internal.PropertyBinder.checkAnnotation(PropertyBinder.java:567) ~[hibernate-core-7.2.0.Final.jar:7.2.0.Final]
+	at org.hibernate.boot.model.internal.PropertyBinder.validateAnnotationsAgainstType(PropertyBinder.java:552) ~[hibernate-core-7.2.0.Final.jar:7.2.0.Final]
+	at org.hibernate.boot.model.internal.PropertyBinder.makeProperty(PropertyBinder.java:435) ~[hibernate-core-7.2.0.Final.jar:7.2.0.Final]
+	at org.hibernate.boot.model.internal.CollectionBinder.bindProperty(CollectionBinder.java:1208) ~[hibernate-core-7.2.0.Final.jar:7.2.0.Final]
+	at org.hibernate.boot.model.internal.CollectionBinder.bind(CollectionBinder.java:1085) ~[hibernate-core-7.2.0.Final.jar:7.2.0.Final]
+	at org.hibernate.boot.model.internal.CollectionBinder.bindCollection(CollectionBinder.java:324) ~[hibernate-core-7.2.0.Final.jar:7.2.0.Final]
+	at org.hibernate.boot.model.internal.PropertyBinder.bindProperty(PropertyBinder.java:895) ~[hibernate-core-7.2.0.Final.jar:7.2.0.Final]
+	at org.hibernate.boot.model.internal.PropertyBinder.buildProperty(PropertyBinder.java:792) ~[hibernate-core-7.2.0.Final.jar:7.2.0.Final]
+	at org.hibernate.boot.model.internal.PropertyBinder.processElementAnnotations(PropertyBinder.java:719) ~[hibernate-core-7.2.0.Final.jar:7.2.0.Final]
+	at org.hibernate.boot.model.internal.EntityBinder.processIdPropertiesIfNotAlready(EntityBinder.java:1072) ~[hibernate-core-7.2.0.Final.jar:7.2.0.Final]
+	at org.hibernate.boot.model.internal.EntityBinder.handleIdentifier(EntityBinder.java:380) ~[hibernate-core-7.2.0.Final.jar:7.2.0.Final]
+	at org.hibernate.boot.model.internal.EntityBinder.bindEntityClass(EntityBinder.java:217) ~[hibernate-core-7.2.0.Final.jar:7.2.0.Final]
+	at org.hibernate.boot.model.internal.AnnotationBinder.bindClass(AnnotationBinder.java:247) ~[hibernate-core-7.2.0.Final.jar:7.2.0.Final]
+	at org.hibernate.boot.model.source.internal.annotations.AnnotationMetadataSourceProcessorImpl.processEntityHierarchies(AnnotationMetadataSourceProcessorImpl.java:190) ~[hibernate-core-7.2.0.Final.jar:7.2.0.Final]
+	at org.hibernate.boot.model.process.spi.MetadataBuildingProcess$1.processEntityHierarchies(MetadataBuildingProcess.java:291) ~[hibernate-core-7.2.0.Final.jar:7.2.0.Final]
+	at org.hibernate.boot.model.process.spi.MetadataBuildingProcess.coordinateProcessors(MetadataBuildingProcess.java:325) ~[hibernate-core-7.2.0.Final.jar:7.2.0.Final]
+	at org.hibernate.boot.model.process.spi.MetadataBuildingProcess.complete(MetadataBuildingProcess.java:199) ~[hibernate-core-7.2.0.Final.jar:7.2.0.Final]
+	at org.hibernate.jpa.boot.internal.EntityManagerFactoryBuilderImpl.metadata(EntityManagerFactoryBuilderImpl.java:1392) ~[hibernate-core-7.2.0.Final.jar:7.2.0.Final]
+	at org.hibernate.jpa.boot.internal.EntityManagerFactoryBuilderImpl.populateSessionFactoryBuilder(EntityManagerFactoryBuilderImpl.java:1472) ~[hibernate-core-7.2.0.Final.jar:7.2.0.Final]
+	at org.hibernate.jpa.boot.internal.EntityManagerFactoryBuilderImpl.build(EntityManagerFactoryBuilderImpl.java:1454) ~[hibernate-core-7.2.0.Final.jar:7.2.0.Final]
+	at org.springframework.orm.jpa.vendor.SpringHibernateJpaPersistenceProvider.createContainerEntityManagerFactory(SpringHibernateJpaPersistenceProvider.java:66) ~[spring-orm-7.0.2.jar:7.0.2]
+	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.createNativeEntityManagerFactory(LocalContainerEntityManagerFactoryBean.java:433) ~[spring-orm-7.0.2.jar:7.0.2]
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.buildNativeEntityManagerFactory(AbstractEntityManagerFactoryBean.java:416) ~[spring-orm-7.0.2.jar:7.0.2]
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.afterPropertiesSet(AbstractEntityManagerFactoryBean.java:396) ~[spring-orm-7.0.2.jar:7.0.2]
+	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.afterPropertiesSet(LocalContainerEntityManagerFactoryBean.java:409) ~[spring-orm-7.0.2.jar:7.0.2]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.invokeInitMethods(AbstractAutowireCapableBeanFactory.java:1864) ~[spring-beans-7.0.2.jar:7.0.2]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1813) ~[spring-beans-7.0.2.jar:7.0.2]
+	... 18 common frames omitted
+
+2026-01-07T23:37:38.806+01:00  INFO 11560 --- [smart-contract-service] [restartedMain] c.l.s.contrat.SmartContratApplication    : Starting SmartContratApplication using Java 24.0.2 with PID 11560 (C:\Projet java\LidCoin Project\smart contrat\smart-contrat\target\classes started by HIDAYA in C:\Projet java\LidCoin Project\smart contrat)
+2026-01-07T23:37:38.817+01:00 DEBUG 11560 --- [smart-contract-service] [restartedMain] c.l.s.contrat.SmartContratApplication    : Running with Spring Boot v4.0.1, Spring v7.0.2
+2026-01-07T23:37:38.819+01:00  INFO 11560 --- [smart-contract-service] [restartedMain] c.l.s.contrat.SmartContratApplication    : No active profile set, falling back to 1 default profile: "default"
+2026-01-07T23:37:39.167+01:00  INFO 11560 --- [smart-contract-service] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-01-07T23:37:39.173+01:00  INFO 11560 --- [smart-contract-service] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-01-07T23:37:41.890+01:00  INFO 11560 --- [smart-contract-service] [restartedMain] o.s.b.f.s.DefaultListableBeanFactory     : Overriding bean definition for bean 'blockchain-service.FeignClientSpecification' with an equivalent definition: replacing [Generic bean: class=org.springframework.cloud.openfeign.FeignClientSpecification; scope=; abstract=false; lazyInit=null; autowireMode=0; dependencyCheck=0; autowireCandidate=true; primary=false; fallback=false; factoryBeanName=null; factoryMethodName=null; initMethodNames=null; destroyMethodNames=null] with [Generic bean: class=org.springframework.cloud.openfeign.FeignClientSpecification; scope=; abstract=false; lazyInit=null; autowireMode=0; dependencyCheck=0; autowireCandidate=true; primary=false; fallback=false; factoryBeanName=null; factoryMethodName=null; initMethodNames=null; destroyMethodNames=null]
+2026-01-07T23:37:41.892+01:00  INFO 11560 --- [smart-contract-service] [restartedMain] o.s.b.f.s.DefaultListableBeanFactory     : Overriding bean definition for bean 'com.lidcoin.smart.contrat.infrastructure.feign.BlockchainServiceClient' with an equivalent definition: replacing [Generic bean: class=org.springframework.cloud.openfeign.FeignClientFactoryBean; scope=; abstract=false; lazyInit=null; autowireMode=2; dependencyCheck=0; autowireCandidate=true; primary=true; fallback=false; factoryBeanName=null; factoryMethodName=null; initMethodNames=null; destroyMethodNames=null] with [Generic bean: class=org.springframework.cloud.openfeign.FeignClientFactoryBean; scope=; abstract=false; lazyInit=null; autowireMode=2; dependencyCheck=0; autowireCandidate=true; primary=true; fallback=false; factoryBeanName=null; factoryMethodName=null; initMethodNames=null; destroyMethodNames=null]
+2026-01-07T23:37:41.893+01:00  INFO 11560 --- [smart-contract-service] [restartedMain] o.s.b.f.s.DefaultListableBeanFactory     : Overriding bean definition for bean 'user-service.FeignClientSpecification' with an equivalent definition: replacing [Generic bean: class=org.springframework.cloud.openfeign.FeignClientSpecification; scope=; abstract=false; lazyInit=null; autowireMode=0; dependencyCheck=0; autowireCandidate=true; primary=false; fallback=false; factoryBeanName=null; factoryMethodName=null; initMethodNames=null; destroyMethodNames=null] with [Generic bean: class=org.springframework.cloud.openfeign.FeignClientSpecification; scope=; abstract=false; lazyInit=null; autowireMode=0; dependencyCheck=0; autowireCandidate=true; primary=false; fallback=false; factoryBeanName=null; factoryMethodName=null; initMethodNames=null; destroyMethodNames=null]
+2026-01-07T23:37:41.895+01:00  INFO 11560 --- [smart-contract-service] [restartedMain] o.s.b.f.s.DefaultListableBeanFactory     : Overriding bean definition for bean 'com.lidcoin.smart.contrat.infrastructure.feign.UserServiceClient' with an equivalent definition: replacing [Generic bean: class=org.springframework.cloud.openfeign.FeignClientFactoryBean; scope=; abstract=false; lazyInit=null; autowireMode=2; dependencyCheck=0; autowireCandidate=true; primary=true; fallback=false; factoryBeanName=null; factoryMethodName=null; initMethodNames=null; destroyMethodNames=null] with [Generic bean: class=org.springframework.cloud.openfeign.FeignClientFactoryBean; scope=; abstract=false; lazyInit=null; autowireMode=2; dependencyCheck=0; autowireCandidate=true; primary=true; fallback=false; factoryBeanName=null; factoryMethodName=null; initMethodNames=null; destroyMethodNames=null]
+2026-01-07T23:37:41.896+01:00  INFO 11560 --- [smart-contract-service] [restartedMain] o.s.b.f.s.DefaultListableBeanFactory     : Overriding bean definition for bean 'wallet-service.FeignClientSpecification' with an equivalent definition: replacing [Generic bean: class=org.springframework.cloud.openfeign.FeignClientSpecification; scope=; abstract=false; lazyInit=null; autowireMode=0; dependencyCheck=0; autowireCandidate=true; primary=false; fallback=false; factoryBeanName=null; factoryMethodName=null; initMethodNames=null; destroyMethodNames=null] with [Generic bean: class=org.springframework.cloud.openfeign.FeignClientSpecification; scope=; abstract=false; lazyInit=null; autowireMode=0; dependencyCheck=0; autowireCandidate=true; primary=false; fallback=false; factoryBeanName=null; factoryMethodName=null; initMethodNames=null; destroyMethodNames=null]
+2026-01-07T23:37:41.897+01:00  INFO 11560 --- [smart-contract-service] [restartedMain] o.s.b.f.s.DefaultListableBeanFactory     : Overriding bean definition for bean 'com.lidcoin.smart.contrat.infrastructure.feign.WalletServiceClient' with an equivalent definition: replacing [Generic bean: class=org.springframework.cloud.openfeign.FeignClientFactoryBean; scope=; abstract=false; lazyInit=null; autowireMode=2; dependencyCheck=0; autowireCandidate=true; primary=true; fallback=false; factoryBeanName=null; factoryMethodName=null; initMethodNames=null; destroyMethodNames=null] with [Generic bean: class=org.springframework.cloud.openfeign.FeignClientFactoryBean; scope=; abstract=false; lazyInit=null; autowireMode=2; dependencyCheck=0; autowireCandidate=true; primary=true; fallback=false; factoryBeanName=null; factoryMethodName=null; initMethodNames=null; destroyMethodNames=null]
+2026-01-07T23:37:42.471+01:00  INFO 11560 --- [smart-contract-service] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-01-07T23:37:42.664+01:00  INFO 11560 --- [smart-contract-service] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 141 ms. Found 1 JPA repository interface.
+2026-01-07T23:37:43.223+01:00  INFO 11560 --- [smart-contract-service] [restartedMain] o.s.cloud.context.scope.GenericScope     : BeanFactory id=99508cd2-228b-3481-97a0-e66cce11e2bb
+2026-01-07T23:37:44.372+01:00  INFO 11560 --- [smart-contract-service] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 7070 (http)
+2026-01-07T23:37:44.404+01:00  INFO 11560 --- [smart-contract-service] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-01-07T23:37:44.405+01:00  INFO 11560 --- [smart-contract-service] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.15]
+2026-01-07T23:37:44.509+01:00  INFO 11560 --- [smart-contract-service] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 5335 ms
+2026-01-07T23:37:45.026+01:00  INFO 11560 --- [smart-contract-service] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-01-07T23:37:45.197+01:00  INFO 11560 --- [smart-contract-service] [restartedMain] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.0.Final
+2026-01-07T23:37:46.411+01:00  INFO 11560 --- [smart-contract-service] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-01-07T23:37:46.485+01:00  INFO 11560 --- [smart-contract-service] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-01-07T23:37:46.869+01:00  INFO 11560 --- [smart-contract-service] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:smartcontractdb user=SA
+2026-01-07T23:37:46.872+01:00  INFO 11560 --- [smart-contract-service] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-01-07T23:37:46.924+01:00  WARN 11560 --- [smart-contract-service] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-01-07T23:37:46.971+01:00  INFO 11560 --- [smart-contract-service] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:mem:smartcontractdb]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.4.240
+	Default catalog/schema: SMARTCONTRACTDB/PUBLIC
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 100
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-01-07T23:37:48.597+01:00  INFO 11560 --- [smart-contract-service] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-01-07T23:37:48.685+01:00  INFO 11560 --- [smart-contract-service] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-01-07T23:37:48.915+01:00  INFO 11560 --- [smart-contract-service] [restartedMain] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-01-07T23:37:50.423+01:00  WARN 11560 --- [smart-contract-service] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-01-07T23:37:50.588+01:00  INFO 11560 --- [smart-contract-service] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2026-01-07T23:37:50.848+01:00 DEBUG 11560 --- [smart-contract-service] [restartedMain] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with filters: DisableEncodeUrlFilter, WebAsyncManagerIntegrationFilter, SecurityContextHolderFilter, HeaderWriterFilter, CorsFilter, LogoutFilter, RequestCacheAwareFilter, SecurityContextHolderAwareRequestFilter, AnonymousAuthenticationFilter, SessionManagementFilter, ExceptionTranslationFilter, AuthorizationFilter
+2026-01-07T23:37:51.470+01:00  INFO 11560 --- [smart-contract-service] [restartedMain] o.s.b.h.a.H2ConsoleAutoConfiguration     : H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:smartcontractdb'
+2026-01-07T23:37:51.636+01:00  INFO 11560 --- [smart-contract-service] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 7070 (http) with context path '/'
+2026-01-07T23:37:51.657+01:00  INFO 11560 --- [smart-contract-service] [restartedMain] c.l.s.contrat.SmartContratApplication    : Started SmartContratApplication in 14.308 seconds (process running for 15.818)
+2026-01-07T23:37:57.094+01:00  INFO 11560 --- [smart-contract-service] [http-nio-7070-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-01-07T23:37:57.155+01:00  INFO 11560 --- [smart-contract-service] [http-nio-7070-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-01-07T23:37:57.163+01:00  INFO 11560 --- [smart-contract-service] [http-nio-7070-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 3 ms
+2026-01-07T23:37:57.190+01:00 DEBUG 11560 --- [smart-contract-service] [http-nio-7070-exec-1] o.s.security.web.FilterChainProxy        : Securing GET /swagger-ui.html
+2026-01-07T23:37:57.232+01:00 DEBUG 11560 --- [smart-contract-service] [http-nio-7070-exec-1] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-01-07T23:37:57.236+01:00 DEBUG 11560 --- [smart-contract-service] [http-nio-7070-exec-1] o.s.s.w.a.Http403ForbiddenEntryPoint     : Pre-authenticated entry point called. Rejecting access
+2026-01-07T23:37:57.247+01:00 DEBUG 11560 --- [smart-contract-service] [http-nio-7070-exec-1] o.s.security.web.FilterChainProxy        : Securing GET /error
+2026-01-07T23:37:57.248+01:00 DEBUG 11560 --- [smart-contract-service] [http-nio-7070-exec-1] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-01-07T23:37:57.249+01:00 DEBUG 11560 --- [smart-contract-service] [http-nio-7070-exec-1] o.s.s.w.a.Http403ForbiddenEntryPoint     : Pre-authenticated entry point called. Rejecting access
+2026-01-07T23:38:01.215+01:00 DEBUG 11560 --- [smart-contract-service] [http-nio-7070-exec-2] o.s.security.web.FilterChainProxy        : Securing GET /swagger-ui.html
+2026-01-07T23:38:01.216+01:00 DEBUG 11560 --- [smart-contract-service] [http-nio-7070-exec-2] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-01-07T23:38:01.216+01:00 DEBUG 11560 --- [smart-contract-service] [http-nio-7070-exec-2] o.s.s.w.a.Http403ForbiddenEntryPoint     : Pre-authenticated entry point called. Rejecting access
+2026-01-07T23:38:01.217+01:00 DEBUG 11560 --- [smart-contract-service] [http-nio-7070-exec-2] o.s.security.web.FilterChainProxy        : Securing GET /error
+2026-01-07T23:38:01.223+01:00 DEBUG 11560 --- [smart-contract-service] [http-nio-7070-exec-2] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-01-07T23:38:01.223+01:00 DEBUG 11560 --- [smart-contract-service] [http-nio-7070-exec-2] o.s.s.w.a.Http403ForbiddenEntryPoint     : Pre-authenticated entry point called. Rejecting access
+2026-01-07T23:44:44.699+01:00 DEBUG 11560 --- [smart-contract-service] [http-nio-7070-exec-5] o.s.security.web.FilterChainProxy        : Securing GET /api/health
+2026-01-07T23:44:44.711+01:00 DEBUG 11560 --- [smart-contract-service] [http-nio-7070-exec-5] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-01-07T23:44:44.773+01:00 DEBUG 11560 --- [smart-contract-service] [http-nio-7070-exec-5] o.s.security.web.FilterChainProxy        : Secured GET /api/health
+2026-01-07T23:44:55.022+01:00 DEBUG 11560 --- [smart-contract-service] [http-nio-7070-exec-6] o.s.security.web.FilterChainProxy        : Securing GET /api/health/ready
+2026-01-07T23:44:55.023+01:00 DEBUG 11560 --- [smart-contract-service] [http-nio-7070-exec-6] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-01-07T23:44:55.023+01:00 DEBUG 11560 --- [smart-contract-service] [http-nio-7070-exec-6] o.s.security.web.FilterChainProxy        : Secured GET /api/health/ready
+2026-01-07T23:45:28.746+01:00 DEBUG 11560 --- [smart-contract-service] [http-nio-7070-exec-7] o.s.security.web.FilterChainProxy        : Securing POST /api/contracts
+2026-01-07T23:45:28.747+01:00 DEBUG 11560 --- [smart-contract-service] [http-nio-7070-exec-7] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-01-07T23:45:28.749+01:00 DEBUG 11560 --- [smart-contract-service] [http-nio-7070-exec-7] o.s.s.w.a.Http403ForbiddenEntryPoint     : Pre-authenticated entry point called. Rejecting access
+2026-01-07T23:45:28.751+01:00 DEBUG 11560 --- [smart-contract-service] [http-nio-7070-exec-7] o.s.security.web.FilterChainProxy        : Securing GET /error
+2026-01-07T23:45:28.754+01:00 DEBUG 11560 --- [smart-contract-service] [http-nio-7070-exec-7] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-01-07T23:45:28.756+01:00 DEBUG 11560 --- [smart-contract-service] [http-nio-7070-exec-7] o.s.s.w.a.Http403ForbiddenEntryPoint     : Pre-authenticated entry point called. Rejecting access
+2026-01-07T23:46:20.344+01:00 DEBUG 11560 --- [smart-contract-service] [http-nio-7070-exec-8] o.s.security.web.FilterChainProxy        : Securing POST /api/contracts
+2026-01-07T23:46:20.346+01:00 DEBUG 11560 --- [smart-contract-service] [http-nio-7070-exec-8] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-01-07T23:46:20.347+01:00 DEBUG 11560 --- [smart-contract-service] [http-nio-7070-exec-8] o.s.s.w.a.Http403ForbiddenEntryPoint     : Pre-authenticated entry point called. Rejecting access
+2026-01-07T23:46:20.348+01:00 DEBUG 11560 --- [smart-contract-service] [http-nio-7070-exec-8] o.s.security.web.FilterChainProxy        : Securing GET /error
+2026-01-07T23:46:20.348+01:00 DEBUG 11560 --- [smart-contract-service] [http-nio-7070-exec-8] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-01-07T23:46:20.349+01:00 DEBUG 11560 --- [smart-contract-service] [http-nio-7070-exec-8] o.s.s.w.a.Http403ForbiddenEntryPoint     : Pre-authenticated entry point called. Rejecting access
+2026-01-07T23:46:38.381+01:00 DEBUG 11560 --- [smart-contract-service] [http-nio-7070-exec-9] o.s.security.web.FilterChainProxy        : Securing POST /api/contracts/execute
+2026-01-07T23:46:38.382+01:00 DEBUG 11560 --- [smart-contract-service] [http-nio-7070-exec-9] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-01-07T23:46:38.383+01:00 DEBUG 11560 --- [smart-contract-service] [http-nio-7070-exec-9] o.s.s.w.a.Http403ForbiddenEntryPoint     : Pre-authenticated entry point called. Rejecting access
+2026-01-07T23:46:38.384+01:00 DEBUG 11560 --- [smart-contract-service] [http-nio-7070-exec-9] o.s.security.web.FilterChainProxy        : Securing GET /error
+2026-01-07T23:46:38.385+01:00 DEBUG 11560 --- [smart-contract-service] [http-nio-7070-exec-9] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-01-07T23:46:38.385+01:00 DEBUG 11560 --- [smart-contract-service] [http-nio-7070-exec-9] o.s.s.w.a.Http403ForbiddenEntryPoint     : Pre-authenticated entry point called. Rejecting access
+2026-01-07T23:46:55.238+01:00 DEBUG 11560 --- [smart-contract-service] [http-nio-7070-exec-10] o.s.security.web.FilterChainProxy        : Securing POST /api/contracts/verify
+2026-01-07T23:46:55.238+01:00 DEBUG 11560 --- [smart-contract-service] [http-nio-7070-exec-10] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-01-07T23:46:55.239+01:00 DEBUG 11560 --- [smart-contract-service] [http-nio-7070-exec-10] o.s.s.w.a.Http403ForbiddenEntryPoint     : Pre-authenticated entry point called. Rejecting access
+2026-01-07T23:46:55.239+01:00 DEBUG 11560 --- [smart-contract-service] [http-nio-7070-exec-10] o.s.security.web.FilterChainProxy        : Securing GET /error
+2026-01-07T23:46:55.240+01:00 DEBUG 11560 --- [smart-contract-service] [http-nio-7070-exec-10] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-01-07T23:46:55.240+01:00 DEBUG 11560 --- [smart-contract-service] [http-nio-7070-exec-10] o.s.s.w.a.Http403ForbiddenEntryPoint     : Pre-authenticated entry point called. Rejecting access
+2026-01-07T23:47:08.251+01:00 DEBUG 11560 --- [smart-contract-service] [http-nio-7070-exec-1] o.s.security.web.FilterChainProxy        : Securing GET /api/contracts/stats
+2026-01-07T23:47:08.252+01:00 DEBUG 11560 --- [smart-contract-service] [http-nio-7070-exec-1] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-01-07T23:47:08.255+01:00 DEBUG 11560 --- [smart-contract-service] [http-nio-7070-exec-1] o.s.s.w.a.Http403ForbiddenEntryPoint     : Pre-authenticated entry point called. Rejecting access
+2026-01-07T23:47:08.257+01:00 DEBUG 11560 --- [smart-contract-service] [http-nio-7070-exec-1] o.s.security.web.FilterChainProxy        : Securing GET /error
+2026-01-07T23:47:08.257+01:00 DEBUG 11560 --- [smart-contract-service] [http-nio-7070-exec-1] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-01-07T23:47:08.258+01:00 DEBUG 11560 --- [smart-contract-service] [http-nio-7070-exec-1] o.s.s.w.a.Http403ForbiddenEntryPoint     : Pre-authenticated entry point called. Rejecting access
+2026-01-07T23:47:11.751+01:00 DEBUG 11560 --- [smart-contract-service] [http-nio-7070-exec-2] o.s.security.web.FilterChainProxy        : Securing GET /api/contracts/stats
+2026-01-07T23:47:11.752+01:00 DEBUG 11560 --- [smart-contract-service] [http-nio-7070-exec-2] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-01-07T23:47:11.752+01:00 DEBUG 11560 --- [smart-contract-service] [http-nio-7070-exec-2] o.s.s.w.a.Http403ForbiddenEntryPoint     : Pre-authenticated entry point called. Rejecting access
+2026-01-07T23:47:11.754+01:00 DEBUG 11560 --- [smart-contract-service] [http-nio-7070-exec-2] o.s.security.web.FilterChainProxy        : Securing GET /error
+2026-01-07T23:47:11.755+01:00 DEBUG 11560 --- [smart-contract-service] [http-nio-7070-exec-2] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-01-07T23:47:11.755+01:00 DEBUG 11560 --- [smart-contract-service] [http-nio-7070-exec-2] o.s.s.w.a.Http403ForbiddenEntryPoint     : Pre-authenticated entry point called. Rejecting access
+2026-01-07T23:49:27.882+01:00 DEBUG 11560 --- [smart-contract-service] [http-nio-7070-exec-4] o.s.security.web.FilterChainProxy        : Securing GET /swagger-ui.html
+2026-01-07T23:49:27.883+01:00 DEBUG 11560 --- [smart-contract-service] [http-nio-7070-exec-4] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-01-07T23:49:27.887+01:00 DEBUG 11560 --- [smart-contract-service] [http-nio-7070-exec-4] o.s.s.w.a.Http403ForbiddenEntryPoint     : Pre-authenticated entry point called. Rejecting access
+2026-01-07T23:49:27.888+01:00 DEBUG 11560 --- [smart-contract-service] [http-nio-7070-exec-4] o.s.security.web.FilterChainProxy        : Securing GET /error
+2026-01-07T23:49:27.889+01:00 DEBUG 11560 --- [smart-contract-service] [http-nio-7070-exec-4] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-01-07T23:49:27.889+01:00 DEBUG 11560 --- [smart-contract-service] [http-nio-7070-exec-4] o.s.s.w.a.Http403ForbiddenEntryPoint     : Pre-authenticated entry point called. Rejecting access
+2026-01-07T23:50:41.505+01:00  INFO 11560 --- [smart-contract-service] [RMI TCP Connection(2)-172.26.240.1] CoolRequest Method Call                  : call:com.lidcoin.smart.contrat.application.controller.SmartContractController.createContract
+2026-01-07T23:50:41.506+01:00  INFO 11560 --- [smart-contract-service] [RMI TCP Connection(2)-172.26.240.1] CoolRequest Method Call                  : args:{0={
+  "bytecode" : "",
+  "isVerified" : false,
+  "contractType" : "TOKEN",
+  "creatorId" : 2550,
+  "contractAddress" : "",
+  "description" : "",
+  "ownerId" : 22099,
+  "optimizationEnabled" : true,
+  "transactionHash" : "",
+  "sourceCode" : "",
+  "gasLimit" : 14428,
+  "balance" : 29536,
+  "executionCount" : 28096,
+  "contractName" : "",
+  "deployedDate" : "2026-01-07 23:50:33",
+  "id" : 29959,
+  "gasPrice" : 21638,
+  "abi" : "",
+  "version" : "",
+  "verificationDate" : "2026-01-07 23:50:33",
+  "createdDate" : "2026-01-07 23:50:33",
+  "blockNumber" : 22049,
+  "lastExecutedDate" : "2026-01-07 23:50:33",
+  "compilerVersion" : "",
+  "status" : "DEPLOYED"
+}}
+2026-01-07T23:50:42.805+01:00  INFO 11560 --- [smart-contract-service] [RMI TCP Connection(2)-172.26.240.1] c.l.s.c.a.service.SmartContractService   : Création d'un nouveau contrat: 
+2026-01-07T23:52:50.502+01:00  INFO 11560 --- [smart-contract-service] [RMI TCP Connection(5)-172.26.240.1] CoolRequest Method Call                  : call:com.lidcoin.smart.contrat.application.controller.SmartContractController.createContract
+2026-01-07T23:52:50.506+01:00  INFO 11560 --- [smart-contract-service] [RMI TCP Connection(5)-172.26.240.1] CoolRequest Method Call                  : args:{0={
+  "id": 29959,
+  "contractName": "MyToken",
+  "contractType": "TOKEN",
+  "description": "ERC20 utility token for payments and rewards",
+  "status": "DEPLOYED",
+
+  "contractAddress": "0xA3bF9C2e4F8d1B7C9aE6D2F4C8b7A1E9F3D5C6B2",
+  "transactionHash": "0x9f2a4c8b7d1e3a6f5c9b2d4e8a7c6f1b9e5d3a2c",
+
+  "creatorId": 2550,
+  "ownerId": 22099,
+
+  "sourceCode": "pragma solidity ^0.8.20; contract MyToken { /* ... */ }",
+  "abi": "[{\"inputs\":[],\"name\":\"totalSupply\",\"outputs\":[{\"type\":\"uint256\"}],\"stateMutability\":\"view\",\"type\":\"function\"}]",
+
+  "bytecode": "0x6080604052348015600f57600080fd5b5060...",
+
+  "compilerVersion": "v0.8.20+commit.a1b79de6",
+  "version": "1.0.0",
+
+  "optimizationEnabled": true,
+  "isVerified": true,
+  "verificationDate": "2026-01-07 23:55:10",
+
+  "gasLimit": 14428,
+  "gasPrice": 21638,
+
+  "balance": 29536,
+  "executionCount": 28096,
+
+  "blockNumber": 22049,
+
+  "createdDate": "2026-01-07 23:50:33",
+  "deployedDate": "2026-01-07 23:50:33",
+  "lastExecutedDate": "2026-01-07 23:50:33"
+}
+}
+2026-01-07T23:52:50.538+01:00  INFO 11560 --- [smart-contract-service] [RMI TCP Connection(5)-172.26.240.1] c.l.s.c.a.service.SmartContractService   : Création d'un nouveau contrat: MyToken
+2026-01-07T23:53:18.339+01:00 DEBUG 11560 --- [smart-contract-service] [http-nio-7070-exec-7] o.s.security.web.FilterChainProxy        : Securing POST /api/contracts/execute
+2026-01-07T23:53:18.342+01:00 DEBUG 11560 --- [smart-contract-service] [http-nio-7070-exec-7] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-01-07T23:53:18.345+01:00 DEBUG 11560 --- [smart-contract-service] [http-nio-7070-exec-7] o.s.s.w.a.Http403ForbiddenEntryPoint     : Pre-authenticated entry point called. Rejecting access
+2026-01-07T23:53:18.347+01:00 DEBUG 11560 --- [smart-contract-service] [http-nio-7070-exec-7] o.s.security.web.FilterChainProxy        : Securing GET /error
+2026-01-07T23:53:18.347+01:00 DEBUG 11560 --- [smart-contract-service] [http-nio-7070-exec-7] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-01-07T23:53:18.348+01:00 DEBUG 11560 --- [smart-contract-service] [http-nio-7070-exec-7] o.s.s.w.a.Http403ForbiddenEntryPoint     : Pre-authenticated entry point called. Rejecting access
+2026-01-07T23:53:44.559+01:00 DEBUG 11560 --- [smart-contract-service] [http-nio-7070-exec-8] o.s.security.web.FilterChainProxy        : Securing GET /api/contracts/status/DEPLOYED
+2026-01-07T23:53:44.561+01:00 DEBUG 11560 --- [smart-contract-service] [http-nio-7070-exec-8] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-01-07T23:53:44.562+01:00 DEBUG 11560 --- [smart-contract-service] [http-nio-7070-exec-8] o.s.s.w.a.Http403ForbiddenEntryPoint     : Pre-authenticated entry point called. Rejecting access
+2026-01-07T23:53:44.569+01:00 DEBUG 11560 --- [smart-contract-service] [http-nio-7070-exec-8] o.s.security.web.FilterChainProxy        : Securing GET /error
+2026-01-07T23:53:44.570+01:00 DEBUG 11560 --- [smart-contract-service] [http-nio-7070-exec-8] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-01-07T23:53:44.572+01:00 DEBUG 11560 --- [smart-contract-service] [http-nio-7070-exec-8] o.s.s.w.a.Http403ForbiddenEntryPoint     : Pre-authenticated entry point called. Rejecting access
+2026-01-07T23:54:11.677+01:00 DEBUG 11560 --- [smart-contract-service] [http-nio-7070-exec-9] o.s.security.web.FilterChainProxy        : Securing POST /api/contracts/deploy
+2026-01-07T23:54:11.679+01:00 DEBUG 11560 --- [smart-contract-service] [http-nio-7070-exec-9] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-01-07T23:54:11.681+01:00 DEBUG 11560 --- [smart-contract-service] [http-nio-7070-exec-9] o.s.s.w.a.Http403ForbiddenEntryPoint     : Pre-authenticated entry point called. Rejecting access
+2026-01-07T23:54:11.683+01:00 DEBUG 11560 --- [smart-contract-service] [http-nio-7070-exec-9] o.s.security.web.FilterChainProxy        : Securing GET /error
+2026-01-07T23:54:11.684+01:00 DEBUG 11560 --- [smart-contract-service] [http-nio-7070-exec-9] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-01-07T23:54:11.686+01:00 DEBUG 11560 --- [smart-contract-service] [http-nio-7070-exec-9] o.s.s.w.a.Http403ForbiddenEntryPoint     : Pre-authenticated entry point called. Rejecting access
+2026-01-07T23:55:01.318+01:00 DEBUG 11560 --- [smart-contract-service] [http-nio-7070-exec-10] o.s.security.web.FilterChainProxy        : Securing POST /api/contracts
+2026-01-07T23:55:01.319+01:00 DEBUG 11560 --- [smart-contract-service] [http-nio-7070-exec-10] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-01-07T23:55:01.321+01:00 DEBUG 11560 --- [smart-contract-service] [http-nio-7070-exec-10] o.s.s.w.a.Http403ForbiddenEntryPoint     : Pre-authenticated entry point called. Rejecting access
+2026-01-07T23:55:01.323+01:00 DEBUG 11560 --- [smart-contract-service] [http-nio-7070-exec-10] o.s.security.web.FilterChainProxy        : Securing GET /error
+2026-01-07T23:55:01.325+01:00 DEBUG 11560 --- [smart-contract-service] [http-nio-7070-exec-10] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-01-07T23:55:01.334+01:00 DEBUG 11560 --- [smart-contract-service] [http-nio-7070-exec-10] o.s.s.w.a.Http403ForbiddenEntryPoint     : Pre-authenticated entry point called. Rejecting access
+2026-01-07T23:58:43.534+01:00  INFO 11560 --- [smart-contract-service] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-01-07T23:58:43.641+01:00  INFO 11560 --- [smart-contract-service] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-01-07T23:58:43.809+01:00  INFO 11560 --- [smart-contract-service] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-01-07T23:58:44.121+01:00  WARN 11560 --- [smart-contract-service] [SpringApplicationShutdownHook] o.s.b.f.support.DisposableBeanAdapter    : Invocation of destroy method failed on bean with name 'inMemoryDatabaseShutdownExecutor': org.h2.jdbc.JdbcSQLNonTransientConnectionException: La base de données est déjà fermée (pour désactiver la fermeture automatique à l'arrêt de la VM, ajoutez "; DB_CLOSE_ON_EXIT = FALSE" à l'URL db)
+Database is already closed (to disable automatic closing at VM shutdown, add ";DB_CLOSE_ON_EXIT=FALSE" to the db URL) [90121-240]
+2026-01-07T23:58:44.128+01:00  INFO 11560 --- [smart-contract-service] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-01-07T23:58:44.165+01:00  INFO 11560 --- [smart-contract-service] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-01-07T23:59:42.743+01:00  INFO 16968 --- [smart-contract-service] [restartedMain] c.l.s.contrat.SmartContratApplication    : Starting SmartContratApplication using Java 24.0.2 with PID 16968 (C:\Projet java\LidCoin Project\smart contrat\smart-contrat\target\classes started by HIDAYA in C:\Projet java\LidCoin Project\smart contrat)
+2026-01-07T23:59:42.750+01:00 DEBUG 16968 --- [smart-contract-service] [restartedMain] c.l.s.contrat.SmartContratApplication    : Running with Spring Boot v4.0.1, Spring v7.0.2
+2026-01-07T23:59:42.752+01:00  INFO 16968 --- [smart-contract-service] [restartedMain] c.l.s.contrat.SmartContratApplication    : No active profile set, falling back to 1 default profile: "default"
+2026-01-07T23:59:42.950+01:00  INFO 16968 --- [smart-contract-service] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-01-07T23:59:42.951+01:00  INFO 16968 --- [smart-contract-service] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-01-07T23:59:45.221+01:00  INFO 16968 --- [smart-contract-service] [restartedMain] o.s.b.f.s.DefaultListableBeanFactory     : Overriding bean definition for bean 'blockchain-service.FeignClientSpecification' with an equivalent definition: replacing [Generic bean: class=org.springframework.cloud.openfeign.FeignClientSpecification; scope=; abstract=false; lazyInit=null; autowireMode=0; dependencyCheck=0; autowireCandidate=true; primary=false; fallback=false; factoryBeanName=null; factoryMethodName=null; initMethodNames=null; destroyMethodNames=null] with [Generic bean: class=org.springframework.cloud.openfeign.FeignClientSpecification; scope=; abstract=false; lazyInit=null; autowireMode=0; dependencyCheck=0; autowireCandidate=true; primary=false; fallback=false; factoryBeanName=null; factoryMethodName=null; initMethodNames=null; destroyMethodNames=null]
+2026-01-07T23:59:45.224+01:00  INFO 16968 --- [smart-contract-service] [restartedMain] o.s.b.f.s.DefaultListableBeanFactory     : Overriding bean definition for bean 'com.lidcoin.smart.contrat.infrastructure.feign.BlockchainServiceClient' with an equivalent definition: replacing [Generic bean: class=org.springframework.cloud.openfeign.FeignClientFactoryBean; scope=; abstract=false; lazyInit=null; autowireMode=2; dependencyCheck=0; autowireCandidate=true; primary=true; fallback=false; factoryBeanName=null; factoryMethodName=null; initMethodNames=null; destroyMethodNames=null] with [Generic bean: class=org.springframework.cloud.openfeign.FeignClientFactoryBean; scope=; abstract=false; lazyInit=null; autowireMode=2; dependencyCheck=0; autowireCandidate=true; primary=true; fallback=false; factoryBeanName=null; factoryMethodName=null; initMethodNames=null; destroyMethodNames=null]
+2026-01-07T23:59:45.226+01:00  INFO 16968 --- [smart-contract-service] [restartedMain] o.s.b.f.s.DefaultListableBeanFactory     : Overriding bean definition for bean 'user-service.FeignClientSpecification' with an equivalent definition: replacing [Generic bean: class=org.springframework.cloud.openfeign.FeignClientSpecification; scope=; abstract=false; lazyInit=null; autowireMode=0; dependencyCheck=0; autowireCandidate=true; primary=false; fallback=false; factoryBeanName=null; factoryMethodName=null; initMethodNames=null; destroyMethodNames=null] with [Generic bean: class=org.springframework.cloud.openfeign.FeignClientSpecification; scope=; abstract=false; lazyInit=null; autowireMode=0; dependencyCheck=0; autowireCandidate=true; primary=false; fallback=false; factoryBeanName=null; factoryMethodName=null; initMethodNames=null; destroyMethodNames=null]
+2026-01-07T23:59:45.232+01:00  INFO 16968 --- [smart-contract-service] [restartedMain] o.s.b.f.s.DefaultListableBeanFactory     : Overriding bean definition for bean 'com.lidcoin.smart.contrat.infrastructure.feign.UserServiceClient' with an equivalent definition: replacing [Generic bean: class=org.springframework.cloud.openfeign.FeignClientFactoryBean; scope=; abstract=false; lazyInit=null; autowireMode=2; dependencyCheck=0; autowireCandidate=true; primary=true; fallback=false; factoryBeanName=null; factoryMethodName=null; initMethodNames=null; destroyMethodNames=null] with [Generic bean: class=org.springframework.cloud.openfeign.FeignClientFactoryBean; scope=; abstract=false; lazyInit=null; autowireMode=2; dependencyCheck=0; autowireCandidate=true; primary=true; fallback=false; factoryBeanName=null; factoryMethodName=null; initMethodNames=null; destroyMethodNames=null]
+2026-01-07T23:59:45.234+01:00  INFO 16968 --- [smart-contract-service] [restartedMain] o.s.b.f.s.DefaultListableBeanFactory     : Overriding bean definition for bean 'wallet-service.FeignClientSpecification' with an equivalent definition: replacing [Generic bean: class=org.springframework.cloud.openfeign.FeignClientSpecification; scope=; abstract=false; lazyInit=null; autowireMode=0; dependencyCheck=0; autowireCandidate=true; primary=false; fallback=false; factoryBeanName=null; factoryMethodName=null; initMethodNames=null; destroyMethodNames=null] with [Generic bean: class=org.springframework.cloud.openfeign.FeignClientSpecification; scope=; abstract=false; lazyInit=null; autowireMode=0; dependencyCheck=0; autowireCandidate=true; primary=false; fallback=false; factoryBeanName=null; factoryMethodName=null; initMethodNames=null; destroyMethodNames=null]
+2026-01-07T23:59:45.236+01:00  INFO 16968 --- [smart-contract-service] [restartedMain] o.s.b.f.s.DefaultListableBeanFactory     : Overriding bean definition for bean 'com.lidcoin.smart.contrat.infrastructure.feign.WalletServiceClient' with an equivalent definition: replacing [Generic bean: class=org.springframework.cloud.openfeign.FeignClientFactoryBean; scope=; abstract=false; lazyInit=null; autowireMode=2; dependencyCheck=0; autowireCandidate=true; primary=true; fallback=false; factoryBeanName=null; factoryMethodName=null; initMethodNames=null; destroyMethodNames=null] with [Generic bean: class=org.springframework.cloud.openfeign.FeignClientFactoryBean; scope=; abstract=false; lazyInit=null; autowireMode=2; dependencyCheck=0; autowireCandidate=true; primary=true; fallback=false; factoryBeanName=null; factoryMethodName=null; initMethodNames=null; destroyMethodNames=null]
+2026-01-07T23:59:45.827+01:00  INFO 16968 --- [smart-contract-service] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-01-07T23:59:45.971+01:00  INFO 16968 --- [smart-contract-service] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 120 ms. Found 1 JPA repository interface.
+2026-01-07T23:59:46.525+01:00  INFO 16968 --- [smart-contract-service] [restartedMain] o.s.cloud.context.scope.GenericScope     : BeanFactory id=99508cd2-228b-3481-97a0-e66cce11e2bb
+2026-01-07T23:59:47.763+01:00  INFO 16968 --- [smart-contract-service] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 7070 (http)
+2026-01-07T23:59:47.817+01:00  INFO 16968 --- [smart-contract-service] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-01-07T23:59:47.818+01:00  INFO 16968 --- [smart-contract-service] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.15]
+2026-01-07T23:59:47.944+01:00  INFO 16968 --- [smart-contract-service] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 4992 ms
+2026-01-07T23:59:48.720+01:00  INFO 16968 --- [smart-contract-service] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-01-07T23:59:48.880+01:00  INFO 16968 --- [smart-contract-service] [restartedMain] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.0.Final
+2026-01-07T23:59:50.168+01:00  INFO 16968 --- [smart-contract-service] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-01-07T23:59:50.258+01:00  INFO 16968 --- [smart-contract-service] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-01-07T23:59:50.794+01:00  INFO 16968 --- [smart-contract-service] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:smartcontractdb user=SA
+2026-01-07T23:59:50.798+01:00  INFO 16968 --- [smart-contract-service] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-01-07T23:59:50.860+01:00  WARN 16968 --- [smart-contract-service] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-01-07T23:59:50.916+01:00  INFO 16968 --- [smart-contract-service] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:mem:smartcontractdb]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.4.240
+	Default catalog/schema: SMARTCONTRACTDB/PUBLIC
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 100
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-01-07T23:59:53.537+01:00  INFO 16968 --- [smart-contract-service] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-01-07T23:59:53.712+01:00  INFO 16968 --- [smart-contract-service] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-01-07T23:59:53.994+01:00  INFO 16968 --- [smart-contract-service] [restartedMain] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-01-07T23:59:56.261+01:00  WARN 16968 --- [smart-contract-service] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-01-07T23:59:56.448+01:00  INFO 16968 --- [smart-contract-service] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2026-01-07T23:59:56.770+01:00 DEBUG 16968 --- [smart-contract-service] [restartedMain] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with filters: DisableEncodeUrlFilter, WebAsyncManagerIntegrationFilter, SecurityContextHolderFilter, HeaderWriterFilter, CorsFilter, LogoutFilter, RequestCacheAwareFilter, SecurityContextHolderAwareRequestFilter, AnonymousAuthenticationFilter, SessionManagementFilter, ExceptionTranslationFilter, AuthorizationFilter
+2026-01-07T23:59:57.338+01:00  INFO 16968 --- [smart-contract-service] [restartedMain] o.s.b.h.a.H2ConsoleAutoConfiguration     : H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:smartcontractdb'
+2026-01-07T23:59:57.505+01:00  INFO 16968 --- [smart-contract-service] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 7070 (http) with context path '/'
+2026-01-07T23:59:57.526+01:00  INFO 16968 --- [smart-contract-service] [restartedMain] c.l.s.contrat.SmartContratApplication    : Started SmartContratApplication in 16.021 seconds (process running for 17.889)
+2026-01-08T00:00:02.302+01:00  INFO 16968 --- [smart-contract-service] [http-nio-7070-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-01-08T00:00:02.319+01:00  INFO 16968 --- [smart-contract-service] [http-nio-7070-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-01-08T00:00:02.323+01:00  INFO 16968 --- [smart-contract-service] [http-nio-7070-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 3 ms
+2026-01-08T00:00:02.348+01:00 DEBUG 16968 --- [smart-contract-service] [http-nio-7070-exec-1] o.s.security.web.FilterChainProxy        : Securing GET /swagger-ui.html
+2026-01-08T00:00:02.369+01:00 DEBUG 16968 --- [smart-contract-service] [http-nio-7070-exec-1] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-01-08T00:00:02.373+01:00 DEBUG 16968 --- [smart-contract-service] [http-nio-7070-exec-1] o.s.security.web.FilterChainProxy        : Secured GET /swagger-ui.html
+2026-01-08T00:00:02.551+01:00 DEBUG 16968 --- [smart-contract-service] [http-nio-7070-exec-1] o.s.security.web.FilterChainProxy        : Securing GET /error
+2026-01-08T00:00:02.552+01:00 DEBUG 16968 --- [smart-contract-service] [http-nio-7070-exec-1] o.s.security.web.FilterChainProxy        : Secured GET /error
+2026-01-08T00:00:02.678+01:00 DEBUG 16968 --- [smart-contract-service] [http-nio-7070-exec-1] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-01-08T00:00:02.801+01:00 DEBUG 16968 --- [smart-contract-service] [http-nio-7070-exec-2] o.s.security.web.FilterChainProxy        : Securing GET /favicon.ico
+2026-01-08T00:00:02.802+01:00 DEBUG 16968 --- [smart-contract-service] [http-nio-7070-exec-2] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-01-08T00:00:02.802+01:00 DEBUG 16968 --- [smart-contract-service] [http-nio-7070-exec-2] o.s.security.web.FilterChainProxy        : Secured GET /favicon.ico
+2026-01-08T00:00:02.808+01:00 DEBUG 16968 --- [smart-contract-service] [http-nio-7070-exec-2] o.s.security.web.FilterChainProxy        : Securing GET /error
+2026-01-08T00:00:02.812+01:00 DEBUG 16968 --- [smart-contract-service] [http-nio-7070-exec-2] o.s.security.web.FilterChainProxy        : Secured GET /error
+2026-01-08T00:00:02.981+01:00 DEBUG 16968 --- [smart-contract-service] [http-nio-7070-exec-2] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-01-08T00:00:16.748+01:00 DEBUG 16968 --- [smart-contract-service] [http-nio-7070-exec-4] o.s.security.web.FilterChainProxy        : Securing POST /api/contracts
+2026-01-08T00:00:16.749+01:00 DEBUG 16968 --- [smart-contract-service] [http-nio-7070-exec-4] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-01-08T00:00:16.750+01:00 DEBUG 16968 --- [smart-contract-service] [http-nio-7070-exec-4] o.s.security.web.FilterChainProxy        : Secured POST /api/contracts
+2026-01-08T00:00:16.992+01:00  INFO 16968 --- [smart-contract-service] [http-nio-7070-exec-4] c.l.s.c.a.service.SmartContractService   : Création d'un nouveau contrat: Escrow Service
+2026-01-08T00:00:44.110+01:00 DEBUG 16968 --- [smart-contract-service] [http-nio-7070-exec-6] o.s.security.web.FilterChainProxy        : Securing POST /api/contracts
+2026-01-08T00:00:44.111+01:00 DEBUG 16968 --- [smart-contract-service] [http-nio-7070-exec-6] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-01-08T00:00:44.111+01:00 DEBUG 16968 --- [smart-contract-service] [http-nio-7070-exec-6] o.s.security.web.FilterChainProxy        : Secured POST /api/contracts
+2026-01-08T00:00:44.113+01:00  INFO 16968 --- [smart-contract-service] [http-nio-7070-exec-6] c.l.s.c.a.service.SmartContractService   : Création d'un nouveau contrat: LidCoin Token
+2026-01-08T00:03:04.101+01:00 DEBUG 16968 --- [smart-contract-service] [http-nio-7070-exec-9] o.s.security.web.FilterChainProxy        : Securing GET /api/contracts/stats
+2026-01-08T00:03:04.103+01:00 DEBUG 16968 --- [smart-contract-service] [http-nio-7070-exec-9] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-01-08T00:03:04.103+01:00 DEBUG 16968 --- [smart-contract-service] [http-nio-7070-exec-9] o.s.security.web.FilterChainProxy        : Secured GET /api/contracts/stats
+2026-01-08T00:03:32.984+01:00 DEBUG 16968 --- [smart-contract-service] [http-nio-7070-exec-10] o.s.security.web.FilterChainProxy        : Securing GET /api/contracts/status/DEPLOYED
+2026-01-08T00:03:32.985+01:00 DEBUG 16968 --- [smart-contract-service] [http-nio-7070-exec-10] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-01-08T00:03:32.985+01:00 DEBUG 16968 --- [smart-contract-service] [http-nio-7070-exec-10] o.s.security.web.FilterChainProxy        : Secured GET /api/contracts/status/DEPLOYED
+2026-01-08T00:06:00.339+01:00  INFO 16968 --- [smart-contract-service] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-01-08T00:06:00.353+01:00  INFO 16968 --- [smart-contract-service] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-01-08T00:06:00.371+01:00  INFO 16968 --- [smart-contract-service] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-01-08T00:06:00.399+01:00  WARN 16968 --- [smart-contract-service] [SpringApplicationShutdownHook] o.s.b.f.support.DisposableBeanAdapter    : Invocation of destroy method failed on bean with name 'inMemoryDatabaseShutdownExecutor': org.h2.jdbc.JdbcSQLNonTransientConnectionException: La base de données est déjà fermée (pour désactiver la fermeture automatique à l'arrêt de la VM, ajoutez "; DB_CLOSE_ON_EXIT = FALSE" à l'URL db)
+Database is already closed (to disable automatic closing at VM shutdown, add ";DB_CLOSE_ON_EXIT=FALSE" to the db URL) [90121-240]
+2026-01-08T00:06:00.400+01:00  INFO 16968 --- [smart-contract-service] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-01-08T00:06:00.404+01:00  INFO 16968 --- [smart-contract-service] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-01-08T00:07:13.210+01:00  INFO 19948 --- [smart-contract-service] [restartedMain] c.l.s.contrat.SmartContratApplication    : Starting SmartContratApplication using Java 24.0.2 with PID 19948 (C:\Projet java\LidCoin Project\smart contrat\smart-contrat\target\classes started by HIDAYA in C:\Projet java\LidCoin Project\smart contrat)
+2026-01-08T00:07:13.215+01:00 DEBUG 19948 --- [smart-contract-service] [restartedMain] c.l.s.contrat.SmartContratApplication    : Running with Spring Boot v4.0.1, Spring v7.0.2
+2026-01-08T00:07:13.217+01:00  INFO 19948 --- [smart-contract-service] [restartedMain] c.l.s.contrat.SmartContratApplication    : No active profile set, falling back to 1 default profile: "default"
+2026-01-08T00:07:13.450+01:00  INFO 19948 --- [smart-contract-service] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-01-08T00:07:13.451+01:00  INFO 19948 --- [smart-contract-service] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-01-08T00:07:15.329+01:00  INFO 19948 --- [smart-contract-service] [restartedMain] o.s.b.f.s.DefaultListableBeanFactory     : Overriding bean definition for bean 'blockchain-service.FeignClientSpecification' with an equivalent definition: replacing [Generic bean: class=org.springframework.cloud.openfeign.FeignClientSpecification; scope=; abstract=false; lazyInit=null; autowireMode=0; dependencyCheck=0; autowireCandidate=true; primary=false; fallback=false; factoryBeanName=null; factoryMethodName=null; initMethodNames=null; destroyMethodNames=null] with [Generic bean: class=org.springframework.cloud.openfeign.FeignClientSpecification; scope=; abstract=false; lazyInit=null; autowireMode=0; dependencyCheck=0; autowireCandidate=true; primary=false; fallback=false; factoryBeanName=null; factoryMethodName=null; initMethodNames=null; destroyMethodNames=null]
+2026-01-08T00:07:15.331+01:00  INFO 19948 --- [smart-contract-service] [restartedMain] o.s.b.f.s.DefaultListableBeanFactory     : Overriding bean definition for bean 'com.lidcoin.smart.contrat.infrastructure.feign.BlockchainServiceClient' with an equivalent definition: replacing [Generic bean: class=org.springframework.cloud.openfeign.FeignClientFactoryBean; scope=; abstract=false; lazyInit=null; autowireMode=2; dependencyCheck=0; autowireCandidate=true; primary=true; fallback=false; factoryBeanName=null; factoryMethodName=null; initMethodNames=null; destroyMethodNames=null] with [Generic bean: class=org.springframework.cloud.openfeign.FeignClientFactoryBean; scope=; abstract=false; lazyInit=null; autowireMode=2; dependencyCheck=0; autowireCandidate=true; primary=true; fallback=false; factoryBeanName=null; factoryMethodName=null; initMethodNames=null; destroyMethodNames=null]
+2026-01-08T00:07:15.333+01:00  INFO 19948 --- [smart-contract-service] [restartedMain] o.s.b.f.s.DefaultListableBeanFactory     : Overriding bean definition for bean 'user-service.FeignClientSpecification' with an equivalent definition: replacing [Generic bean: class=org.springframework.cloud.openfeign.FeignClientSpecification; scope=; abstract=false; lazyInit=null; autowireMode=0; dependencyCheck=0; autowireCandidate=true; primary=false; fallback=false; factoryBeanName=null; factoryMethodName=null; initMethodNames=null; destroyMethodNames=null] with [Generic bean: class=org.springframework.cloud.openfeign.FeignClientSpecification; scope=; abstract=false; lazyInit=null; autowireMode=0; dependencyCheck=0; autowireCandidate=true; primary=false; fallback=false; factoryBeanName=null; factoryMethodName=null; initMethodNames=null; destroyMethodNames=null]
+2026-01-08T00:07:15.334+01:00  INFO 19948 --- [smart-contract-service] [restartedMain] o.s.b.f.s.DefaultListableBeanFactory     : Overriding bean definition for bean 'com.lidcoin.smart.contrat.infrastructure.feign.UserServiceClient' with an equivalent definition: replacing [Generic bean: class=org.springframework.cloud.openfeign.FeignClientFactoryBean; scope=; abstract=false; lazyInit=null; autowireMode=2; dependencyCheck=0; autowireCandidate=true; primary=true; fallback=false; factoryBeanName=null; factoryMethodName=null; initMethodNames=null; destroyMethodNames=null] with [Generic bean: class=org.springframework.cloud.openfeign.FeignClientFactoryBean; scope=; abstract=false; lazyInit=null; autowireMode=2; dependencyCheck=0; autowireCandidate=true; primary=true; fallback=false; factoryBeanName=null; factoryMethodName=null; initMethodNames=null; destroyMethodNames=null]
+2026-01-08T00:07:15.335+01:00  INFO 19948 --- [smart-contract-service] [restartedMain] o.s.b.f.s.DefaultListableBeanFactory     : Overriding bean definition for bean 'wallet-service.FeignClientSpecification' with an equivalent definition: replacing [Generic bean: class=org.springframework.cloud.openfeign.FeignClientSpecification; scope=; abstract=false; lazyInit=null; autowireMode=0; dependencyCheck=0; autowireCandidate=true; primary=false; fallback=false; factoryBeanName=null; factoryMethodName=null; initMethodNames=null; destroyMethodNames=null] with [Generic bean: class=org.springframework.cloud.openfeign.FeignClientSpecification; scope=; abstract=false; lazyInit=null; autowireMode=0; dependencyCheck=0; autowireCandidate=true; primary=false; fallback=false; factoryBeanName=null; factoryMethodName=null; initMethodNames=null; destroyMethodNames=null]
+2026-01-08T00:07:15.336+01:00  INFO 19948 --- [smart-contract-service] [restartedMain] o.s.b.f.s.DefaultListableBeanFactory     : Overriding bean definition for bean 'com.lidcoin.smart.contrat.infrastructure.feign.WalletServiceClient' with an equivalent definition: replacing [Generic bean: class=org.springframework.cloud.openfeign.FeignClientFactoryBean; scope=; abstract=false; lazyInit=null; autowireMode=2; dependencyCheck=0; autowireCandidate=true; primary=true; fallback=false; factoryBeanName=null; factoryMethodName=null; initMethodNames=null; destroyMethodNames=null] with [Generic bean: class=org.springframework.cloud.openfeign.FeignClientFactoryBean; scope=; abstract=false; lazyInit=null; autowireMode=2; dependencyCheck=0; autowireCandidate=true; primary=true; fallback=false; factoryBeanName=null; factoryMethodName=null; initMethodNames=null; destroyMethodNames=null]
+2026-01-08T00:07:15.857+01:00  INFO 19948 --- [smart-contract-service] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-01-08T00:07:15.999+01:00  INFO 19948 --- [smart-contract-service] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 116 ms. Found 1 JPA repository interface.
+2026-01-08T00:07:16.522+01:00  INFO 19948 --- [smart-contract-service] [restartedMain] o.s.cloud.context.scope.GenericScope     : BeanFactory id=99508cd2-228b-3481-97a0-e66cce11e2bb
+2026-01-08T00:07:17.638+01:00  INFO 19948 --- [smart-contract-service] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 7070 (http)
+2026-01-08T00:07:17.676+01:00  INFO 19948 --- [smart-contract-service] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-01-08T00:07:17.677+01:00  INFO 19948 --- [smart-contract-service] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.15]
+2026-01-08T00:07:17.776+01:00  INFO 19948 --- [smart-contract-service] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 4324 ms
+2026-01-08T00:07:18.383+01:00  INFO 19948 --- [smart-contract-service] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-01-08T00:07:18.539+01:00  INFO 19948 --- [smart-contract-service] [restartedMain] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.0.Final
+2026-01-08T00:07:19.824+01:00  INFO 19948 --- [smart-contract-service] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-01-08T00:07:19.908+01:00  INFO 19948 --- [smart-contract-service] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-01-08T00:07:20.315+01:00  INFO 19948 --- [smart-contract-service] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:smartcontractdb user=SA
+2026-01-08T00:07:20.319+01:00  INFO 19948 --- [smart-contract-service] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-01-08T00:07:20.385+01:00  WARN 19948 --- [smart-contract-service] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-01-08T00:07:20.446+01:00  INFO 19948 --- [smart-contract-service] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:mem:smartcontractdb]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.4.240
+	Default catalog/schema: SMARTCONTRACTDB/PUBLIC
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 100
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-01-08T00:07:22.379+01:00  INFO 19948 --- [smart-contract-service] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-01-08T00:07:22.517+01:00  INFO 19948 --- [smart-contract-service] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-01-08T00:07:22.773+01:00  INFO 19948 --- [smart-contract-service] [restartedMain] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-01-08T00:07:24.727+01:00  WARN 19948 --- [smart-contract-service] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-01-08T00:07:24.916+01:00  INFO 19948 --- [smart-contract-service] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2026-01-08T00:07:25.225+01:00 DEBUG 19948 --- [smart-contract-service] [restartedMain] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with filters: DisableEncodeUrlFilter, WebAsyncManagerIntegrationFilter, SecurityContextHolderFilter, HeaderWriterFilter, CorsFilter, LogoutFilter, RequestCacheAwareFilter, SecurityContextHolderAwareRequestFilter, AnonymousAuthenticationFilter, SessionManagementFilter, ExceptionTranslationFilter, AuthorizationFilter
+2026-01-08T00:07:25.799+01:00  INFO 19948 --- [smart-contract-service] [restartedMain] o.s.b.h.a.H2ConsoleAutoConfiguration     : H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:smartcontractdb'
+2026-01-08T00:07:25.977+01:00  INFO 19948 --- [smart-contract-service] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 7070 (http) with context path '/'
+2026-01-08T00:07:25.999+01:00  INFO 19948 --- [smart-contract-service] [restartedMain] c.l.s.contrat.SmartContratApplication    : Started SmartContratApplication in 14.022 seconds (process running for 15.846)
+2026-01-08T00:07:30.168+01:00  INFO 19948 --- [smart-contract-service] [http-nio-7070-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-01-08T00:07:30.169+01:00  INFO 19948 --- [smart-contract-service] [http-nio-7070-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-01-08T00:07:30.182+01:00  INFO 19948 --- [smart-contract-service] [http-nio-7070-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 13 ms
+2026-01-08T00:07:30.219+01:00 DEBUG 19948 --- [smart-contract-service] [http-nio-7070-exec-1] o.s.security.web.FilterChainProxy        : Securing GET /swagger-ui.html
+2026-01-08T00:07:30.252+01:00 DEBUG 19948 --- [smart-contract-service] [http-nio-7070-exec-1] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-01-08T00:07:30.256+01:00 DEBUG 19948 --- [smart-contract-service] [http-nio-7070-exec-1] o.s.security.web.FilterChainProxy        : Secured GET /swagger-ui.html
+2026-01-08T00:07:30.334+01:00 DEBUG 19948 --- [smart-contract-service] [http-nio-7070-exec-1] o.s.security.web.FilterChainProxy        : Securing GET /error
+2026-01-08T00:07:30.334+01:00 DEBUG 19948 --- [smart-contract-service] [http-nio-7070-exec-1] o.s.security.web.FilterChainProxy        : Secured GET /error
+2026-01-08T00:07:30.451+01:00 DEBUG 19948 --- [smart-contract-service] [http-nio-7070-exec-1] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-01-08T00:07:30.518+01:00 DEBUG 19948 --- [smart-contract-service] [http-nio-7070-exec-2] o.s.security.web.FilterChainProxy        : Securing GET /favicon.ico
+2026-01-08T00:07:30.519+01:00 DEBUG 19948 --- [smart-contract-service] [http-nio-7070-exec-2] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-01-08T00:07:30.519+01:00 DEBUG 19948 --- [smart-contract-service] [http-nio-7070-exec-2] o.s.security.web.FilterChainProxy        : Secured GET /favicon.ico
+2026-01-08T00:07:30.530+01:00 DEBUG 19948 --- [smart-contract-service] [http-nio-7070-exec-2] o.s.security.web.FilterChainProxy        : Securing GET /error
+2026-01-08T00:07:30.531+01:00 DEBUG 19948 --- [smart-contract-service] [http-nio-7070-exec-2] o.s.security.web.FilterChainProxy        : Secured GET /error
+2026-01-08T00:07:30.805+01:00 DEBUG 19948 --- [smart-contract-service] [http-nio-7070-exec-2] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-01-08T00:07:38.579+01:00 DEBUG 19948 --- [smart-contract-service] [http-nio-7070-exec-4] o.s.security.web.FilterChainProxy        : Securing POST /api/contracts
+2026-01-08T00:07:38.580+01:00 DEBUG 19948 --- [smart-contract-service] [http-nio-7070-exec-4] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-01-08T00:07:38.581+01:00 DEBUG 19948 --- [smart-contract-service] [http-nio-7070-exec-4] o.s.security.web.FilterChainProxy        : Secured POST /api/contracts
+2026-01-08T00:07:38.795+01:00  INFO 19948 --- [smart-contract-service] [http-nio-7070-exec-4] c.l.s.c.a.service.SmartContractService   : Création d'un nouveau contrat: LidCoin Token
+2026-01-08T00:07:39.092+01:00  INFO 19948 --- [smart-contract-service] [http-nio-7070-exec-4] c.l.s.c.a.service.SmartContractService   : Contrat créé avec succès: ID=1
+2026-01-08T00:07:53.954+01:00 DEBUG 19948 --- [smart-contract-service] [http-nio-7070-exec-5] o.s.security.web.FilterChainProxy        : Securing POST /api/contracts
+2026-01-08T00:07:53.955+01:00 DEBUG 19948 --- [smart-contract-service] [http-nio-7070-exec-5] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-01-08T00:07:53.956+01:00 DEBUG 19948 --- [smart-contract-service] [http-nio-7070-exec-5] o.s.security.web.FilterChainProxy        : Secured POST /api/contracts
+2026-01-08T00:07:53.959+01:00  INFO 19948 --- [smart-contract-service] [http-nio-7070-exec-5] c.l.s.c.a.service.SmartContractService   : Création d'un nouveau contrat: Payment Gateway
+2026-01-08T00:07:53.963+01:00  INFO 19948 --- [smart-contract-service] [http-nio-7070-exec-5] c.l.s.c.a.service.SmartContractService   : Contrat créé avec succès: ID=2
+2026-01-08T00:08:18.799+01:00 DEBUG 19948 --- [smart-contract-service] [http-nio-7070-exec-6] o.s.security.web.FilterChainProxy        : Securing POST /api/contracts
+2026-01-08T00:08:18.800+01:00 DEBUG 19948 --- [smart-contract-service] [http-nio-7070-exec-6] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-01-08T00:08:18.801+01:00 DEBUG 19948 --- [smart-contract-service] [http-nio-7070-exec-6] o.s.security.web.FilterChainProxy        : Secured POST /api/contracts
+2026-01-08T00:08:18.804+01:00  INFO 19948 --- [smart-contract-service] [http-nio-7070-exec-6] c.l.s.c.a.service.SmartContractService   : Création d'un nouveau contrat: Escrow Service
+2026-01-08T00:08:18.809+01:00  INFO 19948 --- [smart-contract-service] [http-nio-7070-exec-6] c.l.s.c.a.service.SmartContractService   : Contrat créé avec succès: ID=3
+2026-01-08T00:08:34.080+01:00 DEBUG 19948 --- [smart-contract-service] [http-nio-7070-exec-9] o.s.security.web.FilterChainProxy        : Securing POST /api/contracts/deploy
+2026-01-08T00:08:34.080+01:00 DEBUG 19948 --- [smart-contract-service] [http-nio-7070-exec-9] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-01-08T00:08:34.080+01:00 DEBUG 19948 --- [smart-contract-service] [http-nio-7070-exec-9] o.s.security.web.FilterChainProxy        : Secured POST /api/contracts/deploy
+2026-01-08T00:08:34.132+01:00  INFO 19948 --- [smart-contract-service] [http-nio-7070-exec-9] c.l.s.c.a.service.SmartContractService   : Déploiement du contrat ID: 1
+2026-01-08T00:08:34.211+01:00 ERROR 19948 --- [smart-contract-service] [http-nio-7070-exec-9] c.l.s.c.a.service.SmartContractService   : Échec du déploiement du contrat
+
+java.lang.StringIndexOutOfBoundsException: Range [0, 40) out of bounds for length 32
+	at java.base/jdk.internal.util.Preconditions$1.apply(Preconditions.java:55) ~[na:na]
+	at java.base/jdk.internal.util.Preconditions$1.apply(Preconditions.java:52) ~[na:na]
+	at java.base/jdk.internal.util.Preconditions$4.apply(Preconditions.java:213) ~[na:na]
+	at java.base/jdk.internal.util.Preconditions$4.apply(Preconditions.java:210) ~[na:na]
+	at java.base/jdk.internal.util.Preconditions.outOfBounds(Preconditions.java:98) ~[na:na]
+	at java.base/jdk.internal.util.Preconditions.outOfBoundsCheckFromToIndex(Preconditions.java:112) ~[na:na]
+	at java.base/jdk.internal.util.Preconditions.checkFromToIndex(Preconditions.java:349) ~[na:na]
+	at java.base/java.lang.String.checkBoundsBeginEnd(String.java:4950) ~[na:na]
+	at java.base/java.lang.String.substring(String.java:2912) ~[na:na]
+	at com.lidcoin.smart.contrat.application.service.SmartContractService.generateContractAddress(SmartContractService.java:208) ~[classes/:na]
+	at com.lidcoin.smart.contrat.application.service.SmartContractService.deployContract(SmartContractService.java:66) ~[classes/:na]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565) ~[na:na]
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:359) ~[spring-aop-7.0.2.jar:7.0.2]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.invokeJoinpoint(ReflectiveMethodInvocation.java:190) ~[spring-aop-7.0.2.jar:7.0.2]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:158) ~[spring-aop-7.0.2.jar:7.0.2]
+	at org.springframework.transaction.interceptor.TransactionAspectSupport.invokeWithinTransaction(TransactionAspectSupport.java:370) ~[spring-tx-7.0.2.jar:7.0.2]
+	at org.springframework.transaction.interceptor.TransactionInterceptor.invoke(TransactionInterceptor.java:118) ~[spring-tx-7.0.2.jar:7.0.2]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:179) ~[spring-aop-7.0.2.jar:7.0.2]
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:719) ~[spring-aop-7.0.2.jar:7.0.2]
+	at com.lidcoin.smart.contrat.application.service.SmartContractService$$SpringCGLIB$$0.deployContract(<generated>) ~[classes/:na]
+	at com.lidcoin.smart.contrat.application.controller.SmartContractController.deployContract(SmartContractController.java:43) ~[classes/:na]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565) ~[na:na]
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:258) ~[spring-web-7.0.2.jar:7.0.2]
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:190) ~[spring-web-7.0.2.jar:7.0.2]
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:117) ~[spring-webmvc-7.0.2.jar:7.0.2]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:934) ~[spring-webmvc-7.0.2.jar:7.0.2]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:853) ~[spring-webmvc-7.0.2.jar:7.0.2]
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:86) ~[spring-webmvc-7.0.2.jar:7.0.2]
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:963) ~[spring-webmvc-7.0.2.jar:7.0.2]
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866) ~[spring-webmvc-7.0.2.jar:7.0.2]
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1003) ~[spring-webmvc-7.0.2.jar:7.0.2]
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:903) ~[spring-webmvc-7.0.2.jar:7.0.2]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:653) ~[jakarta.servlet-api-6.1.0.jar:6.1.0]
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:874) ~[spring-webmvc-7.0.2.jar:7.0.2]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:723) ~[jakarta.servlet-api-6.1.0.jar:6.1.0]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:128) ~[tomcat-embed-core-11.0.15.jar:11.0.15]
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53) ~[tomcat-embed-websocket-11.0.15.jar:11.0.15]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107) ~[tomcat-embed-core-11.0.15.jar:11.0.15]
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:108) ~[spring-web-7.0.2.jar:7.0.2]
+	at org.springframework.security.web.FilterChainProxy.lambda$doFilterInternal$3(FilterChainProxy.java:235) ~[spring-security-web-7.0.2.jar:7.0.2]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:371) ~[spring-security-web-7.0.2.jar:7.0.2]
+	at org.springframework.security.web.access.intercept.AuthorizationFilter.doFilter(AuthorizationFilter.java:101) ~[spring-security-web-7.0.2.jar:7.0.2]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:380) ~[spring-security-web-7.0.2.jar:7.0.2]
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:126) ~[spring-security-web-7.0.2.jar:7.0.2]
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:120) ~[spring-security-web-7.0.2.jar:7.0.2]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:380) ~[spring-security-web-7.0.2.jar:7.0.2]
+	at org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:132) ~[spring-security-web-7.0.2.jar:7.0.2]
+	at org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:86) ~[spring-security-web-7.0.2.jar:7.0.2]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:380) ~[spring-security-web-7.0.2.jar:7.0.2]
+	at org.springframework.security.web.authentication.AnonymousAuthenticationFilter.doFilter(AnonymousAuthenticationFilter.java:100) ~[spring-security-web-7.0.2.jar:7.0.2]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:380) ~[spring-security-web-7.0.2.jar:7.0.2]
+	at org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter.doFilter(SecurityContextHolderAwareRequestFilter.java:181) ~[spring-security-web-7.0.2.jar:7.0.2]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:380) ~[spring-security-web-7.0.2.jar:7.0.2]
+	at org.springframework.security.web.savedrequest.RequestCacheAwareFilter.doFilter(RequestCacheAwareFilter.java:63) ~[spring-security-web-7.0.2.jar:7.0.2]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:380) ~[spring-security-web-7.0.2.jar:7.0.2]
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:110) ~[spring-security-web-7.0.2.jar:7.0.2]
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:96) ~[spring-security-web-7.0.2.jar:7.0.2]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:380) ~[spring-security-web-7.0.2.jar:7.0.2]
+	at org.springframework.web.filter.CorsFilter.doFilterInternal(CorsFilter.java:91) ~[spring-web-7.0.2.jar:7.0.2]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.0.2.jar:7.0.2]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:380) ~[spring-security-web-7.0.2.jar:7.0.2]
+	at org.springframework.security.web.header.HeaderWriterFilter.doHeadersAfter(HeaderWriterFilter.java:90) ~[spring-security-web-7.0.2.jar:7.0.2]
+	at org.springframework.security.web.header.HeaderWriterFilter.doFilterInternal(HeaderWriterFilter.java:75) ~[spring-security-web-7.0.2.jar:7.0.2]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.0.2.jar:7.0.2]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:380) ~[spring-security-web-7.0.2.jar:7.0.2]
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:82) ~[spring-security-web-7.0.2.jar:7.0.2]
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:69) ~[spring-security-web-7.0.2.jar:7.0.2]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:380) ~[spring-security-web-7.0.2.jar:7.0.2]
+	at org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter.doFilterInternal(WebAsyncManagerIntegrationFilter.java:62) ~[spring-security-web-7.0.2.jar:7.0.2]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.0.2.jar:7.0.2]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:380) ~[spring-security-web-7.0.2.jar:7.0.2]
+	at org.springframework.security.web.session.DisableEncodeUrlFilter.doFilterInternal(DisableEncodeUrlFilter.java:42) ~[spring-security-web-7.0.2.jar:7.0.2]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.0.2.jar:7.0.2]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:380) ~[spring-security-web-7.0.2.jar:7.0.2]
+	at org.springframework.security.web.FilterChainProxy.doFilterInternal(FilterChainProxy.java:237) ~[spring-security-web-7.0.2.jar:7.0.2]
+	at org.springframework.security.web.FilterChainProxy.doFilter(FilterChainProxy.java:195) ~[spring-security-web-7.0.2.jar:7.0.2]
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113) ~[spring-web-7.0.2.jar:7.0.2]
+	at org.springframework.web.filter.ServletRequestPathFilter.doFilter(ServletRequestPathFilter.java:52) ~[spring-web-7.0.2.jar:7.0.2]
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113) ~[spring-web-7.0.2.jar:7.0.2]
+	at org.springframework.web.filter.CompositeFilter.doFilter(CompositeFilter.java:74) ~[spring-web-7.0.2.jar:7.0.2]
+	at org.springframework.security.config.annotation.web.configuration.WebSecurityConfiguration$CompositeFilterChainProxy.doFilter(WebSecurityConfiguration.java:317) ~[spring-security-config-7.0.2.jar:7.0.2]
+	at org.springframework.web.filter.DelegatingFilterProxy.invokeDelegate(DelegatingFilterProxy.java:355) ~[spring-web-7.0.2.jar:7.0.2]
+	at org.springframework.web.filter.DelegatingFilterProxy.doFilter(DelegatingFilterProxy.java:272) ~[spring-web-7.0.2.jar:7.0.2]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107) ~[tomcat-embed-core-11.0.15.jar:11.0.15]
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100) ~[spring-web-7.0.2.jar:7.0.2]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.0.2.jar:7.0.2]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107) ~[tomcat-embed-core-11.0.15.jar:11.0.15]
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93) ~[spring-web-7.0.2.jar:7.0.2]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.0.2.jar:7.0.2]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107) ~[tomcat-embed-core-11.0.15.jar:11.0.15]
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199) ~[spring-web-7.0.2.jar:7.0.2]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.0.2.jar:7.0.2]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107) ~[tomcat-embed-core-11.0.15.jar:11.0.15]
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165) ~[tomcat-embed-core-11.0.15.jar:11.0.15]
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77) ~[tomcat-embed-core-11.0.15.jar:11.0.15]
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482) ~[tomcat-embed-core-11.0.15.jar:11.0.15]
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113) ~[tomcat-embed-core-11.0.15.jar:11.0.15]
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83) ~[tomcat-embed-core-11.0.15.jar:11.0.15]
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72) ~[tomcat-embed-core-11.0.15.jar:11.0.15]
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:341) ~[tomcat-embed-core-11.0.15.jar:11.0.15]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397) ~[tomcat-embed-core-11.0.15.jar:11.0.15]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63) ~[tomcat-embed-core-11.0.15.jar:11.0.15]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903) ~[tomcat-embed-core-11.0.15.jar:11.0.15]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1778) ~[tomcat-embed-core-11.0.15.jar:11.0.15]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52) ~[tomcat-embed-core-11.0.15.jar:11.0.15]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:946) ~[tomcat-embed-core-11.0.15.jar:11.0.15]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:480) ~[tomcat-embed-core-11.0.15.jar:11.0.15]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57) ~[tomcat-embed-core-11.0.15.jar:11.0.15]
+	at java.base/java.lang.Thread.run(Thread.java:1447) ~[na:na]
+
+2026-01-08T00:08:57.427+01:00 DEBUG 19948 --- [smart-contract-service] [http-nio-7070-exec-10] o.s.security.web.FilterChainProxy        : Securing POST /api/contracts/execute
+2026-01-08T00:08:57.427+01:00 DEBUG 19948 --- [smart-contract-service] [http-nio-7070-exec-10] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-01-08T00:08:57.427+01:00 DEBUG 19948 --- [smart-contract-service] [http-nio-7070-exec-10] o.s.security.web.FilterChainProxy        : Secured POST /api/contracts/execute
+2026-01-08T00:08:57.446+01:00  INFO 19948 --- [smart-contract-service] [http-nio-7070-exec-10] c.l.s.c.a.service.SmartContractService   : Exécution du contrat: 0x1234567890abcdef
+2026-01-08T00:09:06.388+01:00 DEBUG 19948 --- [smart-contract-service] [http-nio-7070-exec-1] o.s.security.web.FilterChainProxy        : Securing POST /api/contracts/execute
+2026-01-08T00:09:06.391+01:00 DEBUG 19948 --- [smart-contract-service] [http-nio-7070-exec-1] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-01-08T00:09:06.391+01:00 DEBUG 19948 --- [smart-contract-service] [http-nio-7070-exec-1] o.s.security.web.FilterChainProxy        : Secured POST /api/contracts/execute
+2026-01-08T00:09:06.394+01:00  INFO 19948 --- [smart-contract-service] [http-nio-7070-exec-1] c.l.s.c.a.service.SmartContractService   : Exécution du contrat: 0x1234567890abcdef
+2026-01-08T00:09:37.494+01:00 DEBUG 19948 --- [smart-contract-service] [http-nio-7070-exec-4] o.s.security.web.FilterChainProxy        : Securing PUT /api/contracts/0x1234567890abcdef/resume
+2026-01-08T00:09:37.495+01:00 DEBUG 19948 --- [smart-contract-service] [http-nio-7070-exec-4] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-01-08T00:09:37.496+01:00 DEBUG 19948 --- [smart-contract-service] [http-nio-7070-exec-4] o.s.security.web.FilterChainProxy        : Secured PUT /api/contracts/0x1234567890abcdef/resume
+2026-01-08T00:13:55.328+01:00  INFO 19948 --- [smart-contract-service] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-01-08T00:13:55.339+01:00  INFO 19948 --- [smart-contract-service] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-01-08T00:13:55.353+01:00  INFO 19948 --- [smart-contract-service] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-01-08T00:13:55.379+01:00  WARN 19948 --- [smart-contract-service] [SpringApplicationShutdownHook] o.s.b.f.support.DisposableBeanAdapter    : Invocation of destroy method failed on bean with name 'inMemoryDatabaseShutdownExecutor': org.h2.jdbc.JdbcSQLNonTransientConnectionException: La base de données est déjà fermée (pour désactiver la fermeture automatique à l'arrêt de la VM, ajoutez "; DB_CLOSE_ON_EXIT = FALSE" à l'URL db)
+Database is already closed (to disable automatic closing at VM shutdown, add ";DB_CLOSE_ON_EXIT=FALSE" to the db URL) [90121-240]
+2026-01-08T00:13:55.380+01:00  INFO 19948 --- [smart-contract-service] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-01-08T00:13:55.384+01:00  INFO 19948 --- [smart-contract-service] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-01-08T00:14:09.595+01:00  INFO 13956 --- [smart-contract-service] [restartedMain] c.l.s.contrat.SmartContratApplication    : Starting SmartContratApplication using Java 24.0.2 with PID 13956 (C:\Projet java\LidCoin Project\smart contrat\smart-contrat\target\classes started by HIDAYA in C:\Projet java\LidCoin Project\smart contrat)
+2026-01-08T00:14:09.600+01:00 DEBUG 13956 --- [smart-contract-service] [restartedMain] c.l.s.contrat.SmartContratApplication    : Running with Spring Boot v4.0.1, Spring v7.0.2
+2026-01-08T00:14:09.601+01:00  INFO 13956 --- [smart-contract-service] [restartedMain] c.l.s.contrat.SmartContratApplication    : No active profile set, falling back to 1 default profile: "default"
+2026-01-08T00:14:09.843+01:00  INFO 13956 --- [smart-contract-service] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-01-08T00:14:09.844+01:00  INFO 13956 --- [smart-contract-service] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-01-08T00:14:11.995+01:00  INFO 13956 --- [smart-contract-service] [restartedMain] o.s.b.f.s.DefaultListableBeanFactory     : Overriding bean definition for bean 'blockchain-service.FeignClientSpecification' with an equivalent definition: replacing [Generic bean: class=org.springframework.cloud.openfeign.FeignClientSpecification; scope=; abstract=false; lazyInit=null; autowireMode=0; dependencyCheck=0; autowireCandidate=true; primary=false; fallback=false; factoryBeanName=null; factoryMethodName=null; initMethodNames=null; destroyMethodNames=null] with [Generic bean: class=org.springframework.cloud.openfeign.FeignClientSpecification; scope=; abstract=false; lazyInit=null; autowireMode=0; dependencyCheck=0; autowireCandidate=true; primary=false; fallback=false; factoryBeanName=null; factoryMethodName=null; initMethodNames=null; destroyMethodNames=null]
+2026-01-08T00:14:11.999+01:00  INFO 13956 --- [smart-contract-service] [restartedMain] o.s.b.f.s.DefaultListableBeanFactory     : Overriding bean definition for bean 'com.lidcoin.smart.contrat.infrastructure.feign.BlockchainServiceClient' with an equivalent definition: replacing [Generic bean: class=org.springframework.cloud.openfeign.FeignClientFactoryBean; scope=; abstract=false; lazyInit=null; autowireMode=2; dependencyCheck=0; autowireCandidate=true; primary=true; fallback=false; factoryBeanName=null; factoryMethodName=null; initMethodNames=null; destroyMethodNames=null] with [Generic bean: class=org.springframework.cloud.openfeign.FeignClientFactoryBean; scope=; abstract=false; lazyInit=null; autowireMode=2; dependencyCheck=0; autowireCandidate=true; primary=true; fallback=false; factoryBeanName=null; factoryMethodName=null; initMethodNames=null; destroyMethodNames=null]
+2026-01-08T00:14:12.000+01:00  INFO 13956 --- [smart-contract-service] [restartedMain] o.s.b.f.s.DefaultListableBeanFactory     : Overriding bean definition for bean 'user-service.FeignClientSpecification' with an equivalent definition: replacing [Generic bean: class=org.springframework.cloud.openfeign.FeignClientSpecification; scope=; abstract=false; lazyInit=null; autowireMode=0; dependencyCheck=0; autowireCandidate=true; primary=false; fallback=false; factoryBeanName=null; factoryMethodName=null; initMethodNames=null; destroyMethodNames=null] with [Generic bean: class=org.springframework.cloud.openfeign.FeignClientSpecification; scope=; abstract=false; lazyInit=null; autowireMode=0; dependencyCheck=0; autowireCandidate=true; primary=false; fallback=false; factoryBeanName=null; factoryMethodName=null; initMethodNames=null; destroyMethodNames=null]
+2026-01-08T00:14:12.002+01:00  INFO 13956 --- [smart-contract-service] [restartedMain] o.s.b.f.s.DefaultListableBeanFactory     : Overriding bean definition for bean 'com.lidcoin.smart.contrat.infrastructure.feign.UserServiceClient' with an equivalent definition: replacing [Generic bean: class=org.springframework.cloud.openfeign.FeignClientFactoryBean; scope=; abstract=false; lazyInit=null; autowireMode=2; dependencyCheck=0; autowireCandidate=true; primary=true; fallback=false; factoryBeanName=null; factoryMethodName=null; initMethodNames=null; destroyMethodNames=null] with [Generic bean: class=org.springframework.cloud.openfeign.FeignClientFactoryBean; scope=; abstract=false; lazyInit=null; autowireMode=2; dependencyCheck=0; autowireCandidate=true; primary=true; fallback=false; factoryBeanName=null; factoryMethodName=null; initMethodNames=null; destroyMethodNames=null]
+2026-01-08T00:14:12.004+01:00  INFO 13956 --- [smart-contract-service] [restartedMain] o.s.b.f.s.DefaultListableBeanFactory     : Overriding bean definition for bean 'wallet-service.FeignClientSpecification' with an equivalent definition: replacing [Generic bean: class=org.springframework.cloud.openfeign.FeignClientSpecification; scope=; abstract=false; lazyInit=null; autowireMode=0; dependencyCheck=0; autowireCandidate=true; primary=false; fallback=false; factoryBeanName=null; factoryMethodName=null; initMethodNames=null; destroyMethodNames=null] with [Generic bean: class=org.springframework.cloud.openfeign.FeignClientSpecification; scope=; abstract=false; lazyInit=null; autowireMode=0; dependencyCheck=0; autowireCandidate=true; primary=false; fallback=false; factoryBeanName=null; factoryMethodName=null; initMethodNames=null; destroyMethodNames=null]
+2026-01-08T00:14:12.005+01:00  INFO 13956 --- [smart-contract-service] [restartedMain] o.s.b.f.s.DefaultListableBeanFactory     : Overriding bean definition for bean 'com.lidcoin.smart.contrat.infrastructure.feign.WalletServiceClient' with an equivalent definition: replacing [Generic bean: class=org.springframework.cloud.openfeign.FeignClientFactoryBean; scope=; abstract=false; lazyInit=null; autowireMode=2; dependencyCheck=0; autowireCandidate=true; primary=true; fallback=false; factoryBeanName=null; factoryMethodName=null; initMethodNames=null; destroyMethodNames=null] with [Generic bean: class=org.springframework.cloud.openfeign.FeignClientFactoryBean; scope=; abstract=false; lazyInit=null; autowireMode=2; dependencyCheck=0; autowireCandidate=true; primary=true; fallback=false; factoryBeanName=null; factoryMethodName=null; initMethodNames=null; destroyMethodNames=null]
+2026-01-08T00:14:12.490+01:00  INFO 13956 --- [smart-contract-service] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-01-08T00:14:12.623+01:00  INFO 13956 --- [smart-contract-service] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 112 ms. Found 1 JPA repository interface.
+2026-01-08T00:14:13.159+01:00  INFO 13956 --- [smart-contract-service] [restartedMain] o.s.cloud.context.scope.GenericScope     : BeanFactory id=99508cd2-228b-3481-97a0-e66cce11e2bb
+2026-01-08T00:14:14.300+01:00  INFO 13956 --- [smart-contract-service] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 7070 (http)
+2026-01-08T00:14:14.335+01:00  INFO 13956 --- [smart-contract-service] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-01-08T00:14:14.336+01:00  INFO 13956 --- [smart-contract-service] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.15]
+2026-01-08T00:14:14.456+01:00  INFO 13956 --- [smart-contract-service] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 4611 ms
+2026-01-08T00:14:15.316+01:00  INFO 13956 --- [smart-contract-service] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-01-08T00:14:15.465+01:00  INFO 13956 --- [smart-contract-service] [restartedMain] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.0.Final
+2026-01-08T00:14:16.701+01:00  INFO 13956 --- [smart-contract-service] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-01-08T00:14:16.804+01:00  INFO 13956 --- [smart-contract-service] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-01-08T00:14:17.356+01:00  INFO 13956 --- [smart-contract-service] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:smartcontractdb user=SA
+2026-01-08T00:14:17.362+01:00  INFO 13956 --- [smart-contract-service] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-01-08T00:14:17.452+01:00  WARN 13956 --- [smart-contract-service] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-01-08T00:14:17.543+01:00  INFO 13956 --- [smart-contract-service] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:mem:smartcontractdb]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.4.240
+	Default catalog/schema: SMARTCONTRACTDB/PUBLIC
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 100
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-01-08T00:14:21.868+01:00  INFO 13956 --- [smart-contract-service] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-01-08T00:14:22.159+01:00  INFO 13956 --- [smart-contract-service] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-01-08T00:14:22.601+01:00  INFO 13956 --- [smart-contract-service] [restartedMain] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-01-08T00:14:25.229+01:00  WARN 13956 --- [smart-contract-service] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-01-08T00:14:25.412+01:00  INFO 13956 --- [smart-contract-service] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2026-01-08T00:14:25.708+01:00 DEBUG 13956 --- [smart-contract-service] [restartedMain] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with filters: DisableEncodeUrlFilter, WebAsyncManagerIntegrationFilter, SecurityContextHolderFilter, HeaderWriterFilter, CorsFilter, LogoutFilter, RequestCacheAwareFilter, SecurityContextHolderAwareRequestFilter, AnonymousAuthenticationFilter, SessionManagementFilter, ExceptionTranslationFilter, AuthorizationFilter
+2026-01-08T00:14:26.491+01:00  INFO 13956 --- [smart-contract-service] [restartedMain] o.s.b.h.a.H2ConsoleAutoConfiguration     : H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:smartcontractdb'
+2026-01-08T00:14:26.665+01:00  INFO 13956 --- [smart-contract-service] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 7070 (http) with context path '/'
+2026-01-08T00:14:26.684+01:00  INFO 13956 --- [smart-contract-service] [restartedMain] c.l.s.contrat.SmartContratApplication    : Started SmartContratApplication in 19.092 seconds (process running for 20.971)
+2026-01-08T00:14:31.571+01:00  INFO 13956 --- [smart-contract-service] [http-nio-7070-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-01-08T00:14:31.572+01:00  INFO 13956 --- [smart-contract-service] [http-nio-7070-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-01-08T00:14:31.575+01:00  INFO 13956 --- [smart-contract-service] [http-nio-7070-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 3 ms
+2026-01-08T00:14:31.595+01:00 DEBUG 13956 --- [smart-contract-service] [http-nio-7070-exec-1] o.s.security.web.FilterChainProxy        : Securing GET /swagger-ui.html
+2026-01-08T00:14:31.686+01:00 DEBUG 13956 --- [smart-contract-service] [http-nio-7070-exec-1] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-01-08T00:14:31.690+01:00 DEBUG 13956 --- [smart-contract-service] [http-nio-7070-exec-1] o.s.security.web.FilterChainProxy        : Secured GET /swagger-ui.html
+2026-01-08T00:14:31.791+01:00 DEBUG 13956 --- [smart-contract-service] [http-nio-7070-exec-1] o.s.security.web.FilterChainProxy        : Securing GET /error
+2026-01-08T00:14:31.794+01:00 DEBUG 13956 --- [smart-contract-service] [http-nio-7070-exec-1] o.s.security.web.FilterChainProxy        : Secured GET /error
+2026-01-08T00:14:31.916+01:00 DEBUG 13956 --- [smart-contract-service] [http-nio-7070-exec-1] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-01-08T00:14:32.070+01:00 DEBUG 13956 --- [smart-contract-service] [http-nio-7070-exec-2] o.s.security.web.FilterChainProxy        : Securing GET /favicon.ico
+2026-01-08T00:14:32.071+01:00 DEBUG 13956 --- [smart-contract-service] [http-nio-7070-exec-2] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-01-08T00:14:32.071+01:00 DEBUG 13956 --- [smart-contract-service] [http-nio-7070-exec-2] o.s.security.web.FilterChainProxy        : Secured GET /favicon.ico
+2026-01-08T00:14:32.076+01:00 DEBUG 13956 --- [smart-contract-service] [http-nio-7070-exec-2] o.s.security.web.FilterChainProxy        : Securing GET /error
+2026-01-08T00:14:32.077+01:00 DEBUG 13956 --- [smart-contract-service] [http-nio-7070-exec-2] o.s.security.web.FilterChainProxy        : Secured GET /error
+2026-01-08T00:14:32.487+01:00 DEBUG 13956 --- [smart-contract-service] [http-nio-7070-exec-2] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-01-08T00:14:39.565+01:00 DEBUG 13956 --- [smart-contract-service] [http-nio-7070-exec-4] o.s.security.web.FilterChainProxy        : Securing POST /api/contracts/deploy
+2026-01-08T00:14:39.565+01:00 DEBUG 13956 --- [smart-contract-service] [http-nio-7070-exec-4] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-01-08T00:14:39.566+01:00 DEBUG 13956 --- [smart-contract-service] [http-nio-7070-exec-4] o.s.security.web.FilterChainProxy        : Secured POST /api/contracts/deploy
+2026-01-08T00:14:39.763+01:00  INFO 13956 --- [smart-contract-service] [http-nio-7070-exec-4] c.l.s.c.a.service.SmartContractService   : Déploiement du contrat ID: 1
+2026-01-08T00:14:51.125+01:00 DEBUG 13956 --- [smart-contract-service] [http-nio-7070-exec-5] o.s.security.web.FilterChainProxy        : Securing POST /api/contracts
+2026-01-08T00:14:51.126+01:00 DEBUG 13956 --- [smart-contract-service] [http-nio-7070-exec-5] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-01-08T00:14:51.126+01:00 DEBUG 13956 --- [smart-contract-service] [http-nio-7070-exec-5] o.s.security.web.FilterChainProxy        : Secured POST /api/contracts
+2026-01-08T00:14:51.158+01:00  INFO 13956 --- [smart-contract-service] [http-nio-7070-exec-5] c.l.s.c.a.service.SmartContractService   : Création d'un nouveau contrat: LidCoin Token
+2026-01-08T00:14:51.250+01:00  INFO 13956 --- [smart-contract-service] [http-nio-7070-exec-5] c.l.s.c.a.service.SmartContractService   : Contrat créé avec succès: ID=1
+2026-01-08T00:15:04.666+01:00 DEBUG 13956 --- [smart-contract-service] [http-nio-7070-exec-7] o.s.security.web.FilterChainProxy        : Securing POST /api/contracts/deploy
+2026-01-08T00:15:04.666+01:00 DEBUG 13956 --- [smart-contract-service] [http-nio-7070-exec-7] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-01-08T00:15:04.667+01:00 DEBUG 13956 --- [smart-contract-service] [http-nio-7070-exec-7] o.s.security.web.FilterChainProxy        : Secured POST /api/contracts/deploy
+2026-01-08T00:15:04.669+01:00  INFO 13956 --- [smart-contract-service] [http-nio-7070-exec-7] c.l.s.c.a.service.SmartContractService   : Déploiement du contrat ID: 1
+2026-01-08T00:15:04.681+01:00 ERROR 13956 --- [smart-contract-service] [http-nio-7070-exec-7] c.l.s.c.a.service.SmartContractService   : Échec du déploiement du contrat
+
+java.lang.StringIndexOutOfBoundsException: Range [0, 40) out of bounds for length 32
+	at java.base/jdk.internal.util.Preconditions$1.apply(Preconditions.java:55) ~[na:na]
+	at java.base/jdk.internal.util.Preconditions$1.apply(Preconditions.java:52) ~[na:na]
+	at java.base/jdk.internal.util.Preconditions$4.apply(Preconditions.java:213) ~[na:na]
+	at java.base/jdk.internal.util.Preconditions$4.apply(Preconditions.java:210) ~[na:na]
+	at java.base/jdk.internal.util.Preconditions.outOfBounds(Preconditions.java:98) ~[na:na]
+	at java.base/jdk.internal.util.Preconditions.outOfBoundsCheckFromToIndex(Preconditions.java:112) ~[na:na]
+	at java.base/jdk.internal.util.Preconditions.checkFromToIndex(Preconditions.java:349) ~[na:na]
+	at java.base/java.lang.String.checkBoundsBeginEnd(String.java:4950) ~[na:na]
+	at java.base/java.lang.String.substring(String.java:2912) ~[na:na]
+	at com.lidcoin.smart.contrat.application.service.SmartContractService.generateContractAddress(SmartContractService.java:208) ~[classes/:na]
+	at com.lidcoin.smart.contrat.application.service.SmartContractService.deployContract(SmartContractService.java:66) ~[classes/:na]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565) ~[na:na]
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:359) ~[spring-aop-7.0.2.jar:7.0.2]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.invokeJoinpoint(ReflectiveMethodInvocation.java:190) ~[spring-aop-7.0.2.jar:7.0.2]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:158) ~[spring-aop-7.0.2.jar:7.0.2]
+	at org.springframework.transaction.interceptor.TransactionAspectSupport.invokeWithinTransaction(TransactionAspectSupport.java:370) ~[spring-tx-7.0.2.jar:7.0.2]
+	at org.springframework.transaction.interceptor.TransactionInterceptor.invoke(TransactionInterceptor.java:118) ~[spring-tx-7.0.2.jar:7.0.2]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:179) ~[spring-aop-7.0.2.jar:7.0.2]
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:719) ~[spring-aop-7.0.2.jar:7.0.2]
+	at com.lidcoin.smart.contrat.application.service.SmartContractService$$SpringCGLIB$$0.deployContract(<generated>) ~[classes/:na]
+	at com.lidcoin.smart.contrat.application.controller.SmartContractController.deployContract(SmartContractController.java:43) ~[classes/:na]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565) ~[na:na]
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:258) ~[spring-web-7.0.2.jar:7.0.2]
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:190) ~[spring-web-7.0.2.jar:7.0.2]
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:117) ~[spring-webmvc-7.0.2.jar:7.0.2]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:934) ~[spring-webmvc-7.0.2.jar:7.0.2]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:853) ~[spring-webmvc-7.0.2.jar:7.0.2]
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:86) ~[spring-webmvc-7.0.2.jar:7.0.2]
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:963) ~[spring-webmvc-7.0.2.jar:7.0.2]
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866) ~[spring-webmvc-7.0.2.jar:7.0.2]
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1003) ~[spring-webmvc-7.0.2.jar:7.0.2]
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:903) ~[spring-webmvc-7.0.2.jar:7.0.2]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:653) ~[jakarta.servlet-api-6.1.0.jar:6.1.0]
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:874) ~[spring-webmvc-7.0.2.jar:7.0.2]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:723) ~[jakarta.servlet-api-6.1.0.jar:6.1.0]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:128) ~[tomcat-embed-core-11.0.15.jar:11.0.15]
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53) ~[tomcat-embed-websocket-11.0.15.jar:11.0.15]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107) ~[tomcat-embed-core-11.0.15.jar:11.0.15]
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:108) ~[spring-web-7.0.2.jar:7.0.2]
+	at org.springframework.security.web.FilterChainProxy.lambda$doFilterInternal$3(FilterChainProxy.java:235) ~[spring-security-web-7.0.2.jar:7.0.2]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:371) ~[spring-security-web-7.0.2.jar:7.0.2]
+	at org.springframework.security.web.access.intercept.AuthorizationFilter.doFilter(AuthorizationFilter.java:101) ~[spring-security-web-7.0.2.jar:7.0.2]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:380) ~[spring-security-web-7.0.2.jar:7.0.2]
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:126) ~[spring-security-web-7.0.2.jar:7.0.2]
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:120) ~[spring-security-web-7.0.2.jar:7.0.2]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:380) ~[spring-security-web-7.0.2.jar:7.0.2]
+	at org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:132) ~[spring-security-web-7.0.2.jar:7.0.2]
+	at org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:86) ~[spring-security-web-7.0.2.jar:7.0.2]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:380) ~[spring-security-web-7.0.2.jar:7.0.2]
+	at org.springframework.security.web.authentication.AnonymousAuthenticationFilter.doFilter(AnonymousAuthenticationFilter.java:100) ~[spring-security-web-7.0.2.jar:7.0.2]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:380) ~[spring-security-web-7.0.2.jar:7.0.2]
+	at org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter.doFilter(SecurityContextHolderAwareRequestFilter.java:181) ~[spring-security-web-7.0.2.jar:7.0.2]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:380) ~[spring-security-web-7.0.2.jar:7.0.2]
+	at org.springframework.security.web.savedrequest.RequestCacheAwareFilter.doFilter(RequestCacheAwareFilter.java:63) ~[spring-security-web-7.0.2.jar:7.0.2]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:380) ~[spring-security-web-7.0.2.jar:7.0.2]
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:110) ~[spring-security-web-7.0.2.jar:7.0.2]
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:96) ~[spring-security-web-7.0.2.jar:7.0.2]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:380) ~[spring-security-web-7.0.2.jar:7.0.2]
+	at org.springframework.web.filter.CorsFilter.doFilterInternal(CorsFilter.java:91) ~[spring-web-7.0.2.jar:7.0.2]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.0.2.jar:7.0.2]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:380) ~[spring-security-web-7.0.2.jar:7.0.2]
+	at org.springframework.security.web.header.HeaderWriterFilter.doHeadersAfter(HeaderWriterFilter.java:90) ~[spring-security-web-7.0.2.jar:7.0.2]
+	at org.springframework.security.web.header.HeaderWriterFilter.doFilterInternal(HeaderWriterFilter.java:75) ~[spring-security-web-7.0.2.jar:7.0.2]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.0.2.jar:7.0.2]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:380) ~[spring-security-web-7.0.2.jar:7.0.2]
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:82) ~[spring-security-web-7.0.2.jar:7.0.2]
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:69) ~[spring-security-web-7.0.2.jar:7.0.2]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:380) ~[spring-security-web-7.0.2.jar:7.0.2]
+	at org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter.doFilterInternal(WebAsyncManagerIntegrationFilter.java:62) ~[spring-security-web-7.0.2.jar:7.0.2]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.0.2.jar:7.0.2]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:380) ~[spring-security-web-7.0.2.jar:7.0.2]
+	at org.springframework.security.web.session.DisableEncodeUrlFilter.doFilterInternal(DisableEncodeUrlFilter.java:42) ~[spring-security-web-7.0.2.jar:7.0.2]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.0.2.jar:7.0.2]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:380) ~[spring-security-web-7.0.2.jar:7.0.2]
+	at org.springframework.security.web.FilterChainProxy.doFilterInternal(FilterChainProxy.java:237) ~[spring-security-web-7.0.2.jar:7.0.2]
+	at org.springframework.security.web.FilterChainProxy.doFilter(FilterChainProxy.java:195) ~[spring-security-web-7.0.2.jar:7.0.2]
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113) ~[spring-web-7.0.2.jar:7.0.2]
+	at org.springframework.web.filter.ServletRequestPathFilter.doFilter(ServletRequestPathFilter.java:52) ~[spring-web-7.0.2.jar:7.0.2]
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113) ~[spring-web-7.0.2.jar:7.0.2]
+	at org.springframework.web.filter.CompositeFilter.doFilter(CompositeFilter.java:74) ~[spring-web-7.0.2.jar:7.0.2]
+	at org.springframework.security.config.annotation.web.configuration.WebSecurityConfiguration$CompositeFilterChainProxy.doFilter(WebSecurityConfiguration.java:317) ~[spring-security-config-7.0.2.jar:7.0.2]
+	at org.springframework.web.filter.DelegatingFilterProxy.invokeDelegate(DelegatingFilterProxy.java:355) ~[spring-web-7.0.2.jar:7.0.2]
+	at org.springframework.web.filter.DelegatingFilterProxy.doFilter(DelegatingFilterProxy.java:272) ~[spring-web-7.0.2.jar:7.0.2]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107) ~[tomcat-embed-core-11.0.15.jar:11.0.15]
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100) ~[spring-web-7.0.2.jar:7.0.2]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.0.2.jar:7.0.2]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107) ~[tomcat-embed-core-11.0.15.jar:11.0.15]
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93) ~[spring-web-7.0.2.jar:7.0.2]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.0.2.jar:7.0.2]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107) ~[tomcat-embed-core-11.0.15.jar:11.0.15]
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199) ~[spring-web-7.0.2.jar:7.0.2]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.0.2.jar:7.0.2]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107) ~[tomcat-embed-core-11.0.15.jar:11.0.15]
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165) ~[tomcat-embed-core-11.0.15.jar:11.0.15]
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77) ~[tomcat-embed-core-11.0.15.jar:11.0.15]
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482) ~[tomcat-embed-core-11.0.15.jar:11.0.15]
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113) ~[tomcat-embed-core-11.0.15.jar:11.0.15]
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83) ~[tomcat-embed-core-11.0.15.jar:11.0.15]
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72) ~[tomcat-embed-core-11.0.15.jar:11.0.15]
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:341) ~[tomcat-embed-core-11.0.15.jar:11.0.15]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397) ~[tomcat-embed-core-11.0.15.jar:11.0.15]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63) ~[tomcat-embed-core-11.0.15.jar:11.0.15]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903) ~[tomcat-embed-core-11.0.15.jar:11.0.15]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1778) ~[tomcat-embed-core-11.0.15.jar:11.0.15]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52) ~[tomcat-embed-core-11.0.15.jar:11.0.15]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:946) ~[tomcat-embed-core-11.0.15.jar:11.0.15]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:480) ~[tomcat-embed-core-11.0.15.jar:11.0.15]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57) ~[tomcat-embed-core-11.0.15.jar:11.0.15]
+	at java.base/java.lang.Thread.run(Thread.java:1447) ~[na:na]
+
+2026-01-08T00:15:18.886+01:00  INFO 13956 --- [smart-contract-service] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-01-08T00:15:18.895+01:00  INFO 13956 --- [smart-contract-service] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-01-08T00:15:18.904+01:00  INFO 13956 --- [smart-contract-service] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-01-08T00:15:18.916+01:00  WARN 13956 --- [smart-contract-service] [SpringApplicationShutdownHook] o.s.b.f.support.DisposableBeanAdapter    : Invocation of destroy method failed on bean with name 'inMemoryDatabaseShutdownExecutor': org.h2.jdbc.JdbcSQLNonTransientConnectionException: La base de données est déjà fermée (pour désactiver la fermeture automatique à l'arrêt de la VM, ajoutez "; DB_CLOSE_ON_EXIT = FALSE" à l'URL db)
+Database is already closed (to disable automatic closing at VM shutdown, add ";DB_CLOSE_ON_EXIT=FALSE" to the db URL) [90121-240]
+2026-01-08T00:15:18.918+01:00  INFO 13956 --- [smart-contract-service] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-01-08T00:15:18.920+01:00  INFO 13956 --- [smart-contract-service] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
